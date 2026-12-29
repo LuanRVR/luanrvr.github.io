@@ -1,0 +1,640 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-z9YMzjdXZD0pxjsyGMSCKyhQun0yIPV4mvSJ+y0wVmw=' 'sha256-i0g/YmJXauXeBgc4wWsRCkPaXL4iWlDQSHSq24zjesI=' 'sha256-Bovopmym0PLygGMm6G4EITXGRn5ftz2gQeKfvd7x6cY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; connect-src 'self' https://curriculo.lunveddjdlsj.workers.dev; font-src 'self'; base-uri 'self'; form-action 'self' https://curriculo.lunveddjdlsj.workers.dev" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Luan Menezes · Full-Stack Developer</title>
+    <meta
+      name="description"
+      content="Luan Victor Vanderlei de Menezes, 22, remote full-stack developer (based in Boa Vista, Brazil). Angular, React, Vue, Python/FastAPI, Java/Spring Boot, Supabase, Cloudflare."
+    />
+
+    <link rel="canonical" href="https://luanrvr.github.io/curriculo" />
+    <meta property="og:title" content="Luan Menezes · Desenvolvedor Full-Stack" />
+    <meta
+      property="og:description"
+      content="Luan Menezes, desenvolvedor full-stack remoto (base em Boa Vista/RR): experiência e projetos."
+      data-i18n-attr="content:meta.ogDescription"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://luanrvr.github.io/curriculo" />
+    <meta property="og:image" content="https://luanrvr.github.io/img/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Luan Menezes · Desenvolvedor Full-Stack" />
+    <meta
+      name="twitter:description"
+      content="Luan Menezes, desenvolvedor full-stack remoto (base em Boa Vista/RR): experiência e projetos."
+      data-i18n-attr="content:meta.ogDescription"
+    />
+    <meta name="twitter:image" content="https://luanrvr.github.io/img/og.png" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Luan Victor Vanderlei de Menezes",
+        "url": "https://luanrvr.github.io/curriculo",
+        "image": "https://luanrvr.github.io/img/og.png",
+        "description": [
+          "Desenvolvedor full-stack remoto (base em Boa Vista/RR)",
+          "Remote full-stack developer (based in Boa Vista, Brazil)"
+        ]
+      }
+    </script>
+    <meta name="theme-color" content="#0b3d91" />
+    <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />
+    <link rel="preload" href="fonts/fraunces-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="js/theme-early.js"></script>
+  </head>
+  <body>
+    <!-- Curious? Open the console (F12). Something is brewing there. -->
+    <a class="skip" href="#main" data-i18n="a11y.skip">Skip to content</a>
+    <p class="sr-only" id="announcer" aria-live="polite"></p>
+    <div class="progress" id="progress" aria-hidden="true"></div>
+    <div class="loader" id="loader" role="status" aria-live="polite" hidden>
+      <div class="loader-cup" aria-hidden="true">
+        <span class="loader-fill"></span><span class="loader-handle"></span>
+      </div>
+      <p class="mono" data-loader-text></p>
+    </div>
+
+    <header class="top">
+      <nav class="wrap nav" aria-label="Main">
+        <a class="logo" href="index.html" aria-label="Luan Menezes"
+          ><svg class="mark" viewBox="3 6 59 52" width="50" height="44" aria-hidden="true">
+            <use href="img/marca-l.svg#m" /></svg
+          >luan</a
+        >
+        <div class="links">
+          <a href="#about" data-i18n="nav.about">About</a>
+          <a href="#projects" data-i18n="nav.projects">Projects</a>
+          <a href="#experience" data-i18n="nav.experience">Experience</a>
+          <a href="#skills" data-i18n="nav.skills">Skills</a>
+          <a href="#play" data-i18n="nav.play">Play</a>
+          <a class="nav-hire" href="freelance.html" data-i18n="nav.freelance">Hire me</a>
+          <a href="https://www.linkedin.com/in/luan-victor-97b775368" target="_blank" rel="noopener">LinkedIn</a>
+          <button class="lang" type="button" id="lang" aria-label="Language: English. Switch to Portuguese">
+            <span class="lang-opt" data-lang="pt" lang="pt-BR"
+              ><svg class="flag flag-br" viewBox="0 0 28 20" width="28" height="20" aria-hidden="true">
+                <rect width="28" height="20" fill="#009b3a" />
+                <path d="M14 2.2 25.8 10 14 17.8 2.2 10z" fill="#fedf00" />
+                <circle cx="14" cy="10" r="4.6" fill="#002776" />
+                <path d="M9.5 9.1c3.2-1 6.4-.6 9 1.2" stroke="#fff" stroke-width=".9" fill="none" /></svg
+              >PT-BR</span
+            ><span class="lang-opt" data-lang="en" lang="en"
+              ><svg class="flag flag-us" viewBox="0 0 28 20" width="28" height="20" aria-hidden="true">
+                <rect width="28" height="20" fill="#fff" />
+                <rect y="0.00" width="28" height="1.54" fill="#b22234" />
+                <rect y="3.08" width="28" height="1.54" fill="#b22234" />
+                <rect y="6.15" width="28" height="1.54" fill="#b22234" />
+                <rect y="9.23" width="28" height="1.54" fill="#b22234" />
+                <rect y="12.31" width="28" height="1.54" fill="#b22234" />
+                <rect y="15.38" width="28" height="1.54" fill="#b22234" />
+                <rect y="18.46" width="28" height="1.54" fill="#b22234" />
+                <rect width="11.6" height="10.8" fill="#3c3b6e" />
+                <circle cx="1.3" cy="1.3" r=".45" fill="#fff" />
+                <circle cx="3.4" cy="1.3" r=".45" fill="#fff" />
+                <circle cx="5.5" cy="1.3" r=".45" fill="#fff" />
+                <circle cx="7.6" cy="1.3" r=".45" fill="#fff" />
+                <circle cx="9.7" cy="1.3" r=".45" fill="#fff" />
+                <circle cx="1.3" cy="3.4" r=".45" fill="#fff" />
+                <circle cx="3.4" cy="3.4" r=".45" fill="#fff" />
+                <circle cx="5.5" cy="3.4" r=".45" fill="#fff" />
+                <circle cx="7.6" cy="3.4" r=".45" fill="#fff" />
+                <circle cx="9.7" cy="3.4" r=".45" fill="#fff" />
+                <circle cx="1.3" cy="5.5" r=".45" fill="#fff" />
+                <circle cx="3.4" cy="5.5" r=".45" fill="#fff" />
+                <circle cx="5.5" cy="5.5" r=".45" fill="#fff" />
+                <circle cx="7.6" cy="5.5" r=".45" fill="#fff" />
+                <circle cx="9.7" cy="5.5" r=".45" fill="#fff" />
+                <circle cx="1.3" cy="7.6" r=".45" fill="#fff" />
+                <circle cx="3.4" cy="7.6" r=".45" fill="#fff" />
+                <circle cx="5.5" cy="7.6" r=".45" fill="#fff" />
+                <circle cx="7.6" cy="7.6" r=".45" fill="#fff" />
+                <circle cx="9.7" cy="7.6" r=".45" fill="#fff" />
+                <circle cx="1.3" cy="9.7" r=".45" fill="#fff" />
+                <circle cx="3.4" cy="9.7" r=".45" fill="#fff" />
+                <circle cx="5.5" cy="9.7" r=".45" fill="#fff" />
+                <circle cx="7.6" cy="9.7" r=".45" fill="#fff" />
+                <circle cx="9.7" cy="9.7" r=".45" fill="#fff" /></svg
+              >EN</span
+            >
+          </button>
+          <button
+            class="theme"
+            type="button"
+            aria-label="Toggle dark mode"
+            data-i18n-attr="aria-label:a11y.theme"
+            id="theme"
+          >
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+              <path fill="currentColor" d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z" />
+            </svg>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="wrap hero">
+        <div class="hero-text">
+          <p class="kicker mono">
+            <span class="dot" aria-hidden="true"></span
+            ><span data-i18n="hero.kicker">open to work · remote or on-site</span>
+          </p>
+          <h1>Luan Victor<br />Vanderlei de Menezes</h1>
+          <p class="rotator mono">
+            &gt; <span data-i18n="hero.role">full-stack dev</span> · <span id="rot">Angular + FastAPI</span
+            ><span class="caret" aria-hidden="true"></span>
+          </p>
+          <p class="lead" data-i18n="hero.lead">
+            I build web systems end to end, from the data model and the API to the screen and the production deploy. Two
+            years on public-sector enterprise systems at <strong>TCE-RR</strong>, plus freelance products running in
+            production for real clients.
+          </p>
+          <div class="cta">
+            <a class="btn primary" href="Luan_Menezes_Curriculo_PT.pdf" download lang="pt-BR"
+              >Currículo em português (PDF)</a
+            >
+            <a class="btn" href="Luan_Menezes_Resume_EN.pdf" download lang="en">Resume in English (PDF)</a>
+            <a class="btn" href="#contact" data-i18n="hero.contact">Get in touch</a>
+          </div>
+        </div>
+
+        <div class="portrait">
+          <div class="ring">
+            <picture>
+              <source srcset="luan.webp" type="image/webp" />
+              <img
+                src="luan.jpg"
+                width="400"
+                height="400"
+                alt="Luan Menezes smiling, wearing glasses, a dark suit and tie"
+                data-i18n-attr="alt:hero.photoAlt"
+              />
+            </picture>
+          </div>
+          <svg class="coffee" viewBox="0 0 220 240" width="120" height="131" aria-hidden="true">
+            <g class="steam" fill="none" stroke-linecap="round" stroke-width="6">
+              <path class="s1" d="M80 92c-12-14 12-22 0-38s10-22 2-34" />
+              <path class="s2" d="M110 92c-12-14 12-22 0-38s10-22 2-34" />
+              <path class="s3" d="M140 92c-12-14 12-22 0-38s10-22 2-34" />
+            </g>
+            <ellipse class="saucer" cx="110" cy="214" rx="96" ry="14" />
+            <path class="handle" d="M176 120c34 0 34 52 0 52" fill="none" stroke-width="12" />
+            <path class="mug" d="M42 104h136l-10 92a14 14 0 0 1-14 12H66a14 14 0 0 1-14-12z" />
+            <ellipse class="coffee-top" cx="110" cy="106" rx="68" ry="9" />
+            <text class="mug-text" x="110" y="168" text-anchor="middle">&lt;/&gt;</text>
+          </svg>
+        </div>
+
+        <ul class="stats" aria-label="Highlights">
+          <li>
+            <b><span data-count="2">2</span> <span data-i18n="stats.years">yrs</span></b
+            ><span data-i18n="stats.yearsLabel">enterprise full-stack</span>
+          </li>
+          <li><b data-count="4">4</b><span data-i18n="stats.freelance">freelance systems built</span></li>
+          <li>
+            <b data-count="37">37</b
+            ><span data-i18n="stats.prs">reviewed PRs on the main platform (Allogare/Reclutch)</span>
+          </li>
+          <li><b>~550</b><span data-i18n="stats.mainTests">automated tests on the main platform</span></li>
+          <li>
+            <b><span data-count="1400">1,400</span>+</b
+            ><span data-i18n="stats.tests">automated tests written (all projects)</span>
+          </li>
+        </ul>
+      </section>
+
+      <section class="wrap" id="about">
+        <h2 class="reveal"><span class="num mono">01</span><span data-i18n="about.title">About me</span></h2>
+        <div class="about reveal">
+          <div class="about-text">
+            <p data-i18n="about.p1">
+              I'm Luan, 22. I like gaming, programming, and figuring out <em>how things actually work</em>. I'm into the
+              history of computing, and I enjoy trying new tools and judging them honestly before adopting them.
+            </p>
+            <p data-i18n="about.p2">
+              <strong>Cybersecurity</strong> is where I want to grow. I'm planning a postgraduate degree in it, and I
+              already bring that mindset to daily work: secrets out of the code, least-privilege access, and review
+              before shipping.
+            </p>
+            <p data-i18n="about.p3">
+              I get deeply focused on work, especially when it's something new, something I care about, or something
+              people I trust ask me for. Usually that's my managers and supervisors.
+            </p>
+          </div>
+          <ul class="facts">
+            <li><span class="mono" data-i18n="facts.age">age</span>22</li>
+            <li>
+              <span class="mono" data-i18n="facts.based">location</span
+              ><span data-i18n="facts.basedValue">Remote · based in Boa Vista, Brazil (UTC−4)</span>
+            </li>
+            <li>
+              <span class="mono" data-i18n="facts.setup">setup</span
+              ><span data-i18n="facts.setupValue">Windows PC (Ryzen 5700X · RX 6750 · 32 GB) and a Mac</span>
+            </li>
+            <li>
+              <span class="mono" data-i18n="facts.internet">internet</span
+              ><span data-i18n="facts.internetValue">stable broadband, as it should be</span>
+            </li>
+            <li>
+              <span class="mono" data-i18n="facts.exploring">exploring</span
+              ><span data-i18n="facts.exploringValue">AI agents and RAG (hands-on experiments), cybersecurity</span>
+            </li>
+            <li>
+              <span class="mono" data-i18n="facts.fuel">fuel</span><span data-i18n="facts.fuelValue">coffee</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="wrap" id="projects">
+        <h2 class="reveal"><span class="num mono">02</span><span data-i18n="projects.title">Projects</span></h2>
+        <div class="grid">
+          <article class="card reveal">
+            <div class="card-shots">
+              <img
+                src="img/site-allogare.webp"
+                width="960"
+                height="600"
+                loading="lazy"
+                alt="Allogare home page showing its clutch and jewelry rental catalog"
+                data-i18n-attr="alt:shots.allogare"
+              />
+            </div>
+            <p class="tag mono" data-i18n="projects.allogare.tag">freelance · in production</p>
+            <h3>Allogare</h3>
+            <p data-i18n="projects.allogare.desc">
+              A clutch and jewelry rental site in Boa Vista/RR, with availability by event date, Pix payments, PDF
+              contracts and Google sign-in.
+            </p>
+            <ul class="chips">
+              <li>Vue 3</li>
+              <li>Supabase</li>
+              <li>Cloudflare Workers</li>
+            </ul>
+            <p class="visit">
+              <a class="go" href="https://allogareclutches.com.br" target="_blank" rel="noopener"
+                >Allogare <span aria-hidden="true">↗</span></a
+              >
+            </p>
+          </article>
+          <article class="card reveal">
+            <div class="card-shots">
+              <img
+                src="img/site-reclutch.webp"
+                width="960"
+                height="600"
+                loading="lazy"
+                alt="Reclutch home page with its coffee-colored visual identity"
+                data-i18n-attr="alt:shots.reclutch"
+              />
+            </div>
+            <p class="tag mono" data-i18n="projects.reclutch.tag">freelance · in production</p>
+            <h3>Reclutch</h3>
+            <p data-i18n="projects.reclutch.desc">
+              A clutch rental site in Poços de Caldas/MG with its own coffee-toned identity, Instagram and WhatsApp
+              shortcuts, and a color wheel page made at the client's request to match a bag to a dress.
+            </p>
+            <ul class="chips">
+              <li>Vue 3</li>
+              <li>Supabase</li>
+              <li>Cloudflare Workers</li>
+            </ul>
+            <p class="visit">
+              <a class="go" href="https://reclutch.com.br" target="_blank" rel="noopener"
+                >Reclutch <span aria-hidden="true">↗</span></a
+              >
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <p class="tag mono" data-i18n="projects.sorriso.tag">freelance · internal system</p>
+            <h3>Sorriso Controle</h3>
+            <p data-i18n="projects.sorriso.desc">
+              Budget control for a dental clinic: a 6-month procedure budget with alerts at 25/50/75/90/100% and
+              automatic blocking at 100%, filtered reports with charts, and admin/staff roles. Health data handled under
+              LGPD, with no real patient data in code or tests.
+            </p>
+            <ul class="chips">
+              <li>React</li>
+              <li>TypeScript</li>
+              <li>Tailwind</li>
+              <li>Supabase</li>
+              <li>Recharts</li>
+              <li>Playwright</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-shots">
+              <img
+                src="img/site-switch.webp"
+                width="960"
+                height="600"
+                loading="lazy"
+                alt="Switch Clutch home page"
+                data-i18n-attr="alt:shots.switch"
+              />
+              <img
+                src="img/painel-resultados.webp"
+                width="960"
+                height="703"
+                loading="lazy"
+                alt="Store owner dashboard with sales and visits (test data)"
+                data-i18n-attr="alt:shots.panel"
+              />
+            </div>
+            <p class="tag mono" data-i18n="projects.switch.tag">freelance · in progress</p>
+            <h3>Switch Clutch</h3>
+            <p data-i18n="projects.switch.desc">
+              Third adaptation of the rental platform, in progress for a store in São Luís/MA, adding Mercado Pago
+              payments via webhook and transactional e-mail.
+            </p>
+            <ul class="chips">
+              <li>Vue 3</li>
+              <li>Supabase</li>
+              <li>Mercado Pago API</li>
+              <li>SMTP</li>
+              <li>Cloudflare Workers</li>
+            </ul>
+            <p class="visit">
+              <a
+                class="go"
+                href="https://switchclutch.lunveddjdlsj.workers.dev"
+                target="_blank"
+                rel="noopener"
+                data-i18n="projects.switch.link"
+                >Preview <span aria-hidden="true">↗</span></a
+              >
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <p class="tag mono" data-i18n="projects.superpromo.tag">final course project</p>
+            <h3>Superpromo</h3>
+            <p data-i18n="projects.superpromo.desc">
+              Supermarket deals platform with a map of stores and offers. REST API with JWT authentication, versioned
+              migrations and OpenAPI docs; tested with JUnit, Vitest, Playwright and axe-core accessibility checks.
+            </p>
+            <ul class="chips">
+              <li>React</li>
+              <li>TypeScript</li>
+              <li>TanStack Query</li>
+              <li>Leaflet</li>
+              <li>Java 21</li>
+              <li>Spring Boot</li>
+              <li>Spring Security · JWT</li>
+              <li>Flyway</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <p class="tag mono" data-i18n="projects.gitplan.tag">TCE-RR · enterprise</p>
+            <h3>GITPLAN</h3>
+            <p data-i18n="projects.gitplan.desc">
+              Planning and management system in use at TCE-RR. It consumes the GitLab APIs to bring team planning and
+              actual work progress into one place. I've been involved since the first versions.
+            </p>
+            <ul class="chips">
+              <li>Angular</li>
+              <li>FastAPI</li>
+              <li>PostgreSQL</li>
+              <li>GitLab API</li>
+              <li>OAuth2</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <p class="tag mono" data-i18n="projects.legacy.tag">TCE-RR · enterprise</p>
+            <h3 data-i18n="projects.legacy.title">Legacy modernization</h3>
+            <p data-i18n="projects.legacy.desc">
+              A monolithic system split into independent services, with centralized routing through an API Gateway and
+              DTO contracts. Each service became independently deployable and testable.
+            </p>
+            <ul class="chips">
+              <li>Java</li>
+              <li>Spring Boot</li>
+              <li>Microservices</li>
+              <li>API Gateway</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="wrap" id="experience">
+        <h2 class="reveal"><span class="num mono">03</span><span data-i18n="experience.title">Experience</span></h2>
+        <ol class="timeline reveal">
+          <li>
+            <p class="when mono" data-i18n="experience.freelance.when">Oct 2026 – present</p>
+            <h3 data-i18n="experience.freelance.role">Freelance Full-Stack Developer</h3>
+            <p class="where" data-i18n="experience.freelance.where">Web products for small businesses</p>
+            <ul>
+              <li data-i18n="experience.freelance.b1">
+                Designed, built and deployed web systems for real clients, from requirements and data modeling to
+                domain, DNS and go-live.
+              </li>
+              <li data-i18n="experience.freelance.b2">
+                Shipped 37 reviewed pull requests on the main platform, with ~550 automated tests gating every merge.
+              </li>
+              <li data-i18n="experience.freelance.b3">
+                Led AI coding agents (Claude Code, Codex) as technical coordinator: task breakdown, code review,
+                security rules and test-based acceptance.
+              </li>
+            </ul>
+          </li>
+          <li>
+            <p class="when mono" data-i18n="experience.tce.when">Sep 2024 – Sep 2026</p>
+            <h3 data-i18n="experience.tce.role">Full-Stack Developer (internship)</h3>
+            <p class="where" data-i18n="experience.tce.where">State Court of Accounts of Roraima (TCE-RR)</p>
+            <ul>
+              <li data-i18n="experience.tce.b1">
+                Built and maintained Angular screens consuming in-house FastAPI APIs, owning modeling, endpoints,
+                screens and production fixes.
+              </li>
+              <li data-i18n="experience.tce.b2">
+                Replaced manual data-collection routines with automations and system integrations.
+              </li>
+              <li data-i18n="experience.tce.b3">
+                Delivered Spring Boot services with DTO contracts; helped split legacy modules into microservices behind
+                an API Gateway.
+              </li>
+              <li data-i18n="experience.tce.b4">
+                Implemented OAuth2 Client Credentials for external services and optimized slow PostgreSQL reports.
+              </li>
+            </ul>
+          </li>
+        </ol>
+      </section>
+
+      <section class="wrap" id="skills">
+        <h2 class="reveal"><span class="num mono">04</span><span data-i18n="skills.title">Skills</span></h2>
+        <div class="skills reveal">
+          <div>
+            <h3 data-i18n="skills.front">Front-end</h3>
+            <p data-i18n="skills.frontBody">
+              Angular, React, Vue 3, TypeScript, Tailwind CSS, TanStack Query, responsive design
+            </p>
+          </div>
+          <div>
+            <h3 data-i18n="skills.back">Back-end</h3>
+            <p data-i18n="skills.backBody">
+              Python (FastAPI), Java 21 (Spring Boot, Security, JPA, Flyway), REST APIs, microservices, API Gateway,
+              OAuth2, JWT
+            </p>
+          </div>
+          <div>
+            <h3 data-i18n="skills.data">Data &amp; cloud</h3>
+            <p data-i18n="skills.dataBody">
+              PostgreSQL, SQL, Supabase (Auth, RLS, Edge Functions), Power BI, Cloudflare Workers, Docker
+            </p>
+          </div>
+          <div>
+            <h3 data-i18n="skills.quality">Quality &amp; security</h3>
+            <p data-i18n="skills.qualityBody">
+              Playwright, Vitest, Testing Library, JUnit, axe-core, GitHub Actions CI, code review, secrets handling,
+              least privilege
+            </p>
+          </div>
+          <div>
+            <h3 data-i18n="skills.integrations">Integrations</h3>
+            <p data-i18n="skills.integrationsBody">
+              Mercado Pago (Pix, webhooks), Google OAuth, GitLab API, SMTP, PDF generation, Search Console, GA4
+            </p>
+          </div>
+          <div>
+            <h3 data-i18n="skills.ai">AI &amp; ways of working</h3>
+            <p data-i18n="skills.aiBody">
+              AI agents and RAG (experiments), Claude Code, Codex, Git/GitLab/GitHub, Scrum, LGPD-aware data handling
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="wrap" id="education">
+        <h2 class="reveal">
+          <span class="num mono">05</span><span data-i18n="education.title">Education &amp; languages</span>
+        </h2>
+        <div class="skills reveal">
+          <div>
+            <h3 data-i18n="education.degree">Systems Analysis and Development</h3>
+            <p data-i18n="education.degreeBody">
+              Technologist degree, Federal Institute of Roraima (IFRR), 6th semester in progress. Planning a
+              postgraduate degree in cybersecurity.
+            </p>
+          </div>
+          <div>
+            <h3 data-i18n="education.languages">Languages</h3>
+            <p data-i18n="education.languagesBody">
+              Portuguese (native) · English advanced/fluent, with study abroad at Bayswater College, Toronto (2024)
+            </p>
+          </div>
+          <div>
+            <h3 data-i18n="education.certs">Certifications</h3>
+            <p data-i18n="education.certsBody">
+              Applied AI for Business (Sebrae) · Advanced Computing (Senac) · Python and Excel (Alura)
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="wrap" id="play">
+        <h2 class="reveal"><span class="num mono">06</span><span data-i18n="play.title">Coffee break</span></h2>
+        <div class="game reveal">
+          <div class="game-head">
+            <p>
+              <span data-i18n="play.desc"
+                >Collect every coffee bean and dodge the bugs. Grab a “fix” to squash them.</span
+              >
+              <span class="mono hint" data-i18n="play.hint">arrows / WASD · swipe on mobile</span>
+            </p>
+            <p class="mono score">
+              <span data-i18n="play.score">score</span> <b id="g-score">0</b> · <span data-i18n="play.best">best</span>
+              <b id="g-best">0</b> · <span data-i18n="play.lives">lives</span> <b id="g-lives">3</b>
+            </p>
+            <p class="mono password" id="g-password-row" hidden>
+              ~ <span data-i18n="play.passwordLabel">password</span>: <b id="g-password"></b> ~
+            </p>
+          </div>
+          <p class="sr-only" id="g-sr" data-i18n="play.srDesc">
+            This is a visual game played with the arrow keys. Score, lives and game messages are read aloud as they
+            change. Skipping it loses nothing from the résumé.
+          </p>
+          <p class="sr-only" id="g-live" aria-live="polite"></p>
+          <div class="game-stage">
+            <canvas
+              id="game"
+              width="420"
+              height="420"
+              role="img"
+              aria-label="Maze mini game: collect coffee beans and avoid bugs"
+              aria-describedby="g-sr"
+              data-i18n-attr="aria-label:play.canvas"
+            ></canvas>
+            <button class="btn primary game-start" id="g-start" type="button" data-i18n="play.start">Start</button>
+          </div>
+          <div class="pad" aria-label="Game controls" data-i18n-attr="aria-label:play.controls">
+            <button type="button" data-dir="up" aria-label="Up">▲</button>
+            <button type="button" data-dir="left" aria-label="Left">◀</button>
+            <button type="button" data-dir="down" aria-label="Down">▼</button>
+            <button type="button" data-dir="right" aria-label="Right">▶</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="wrap contact" id="contact">
+        <h2 class="reveal"><span class="num mono">07</span><span data-i18n="contact.title">Contact</span></h2>
+        <p data-i18n="contact.text">
+          Open to full-stack and back-end roles, remote from anywhere or on-site in Boa Vista, Brazil.
+        </p>
+        <div class="cta">
+          <a class="btn primary" href="mailto:luancandidato07@gmail.com">luancandidato07@gmail.com</a>
+          <a class="btn" href="https://wa.me/5595991522429" target="_blank" rel="noopener">WhatsApp (95) 99152-2429</a>
+          <a class="btn" href="https://www.linkedin.com/in/luan-victor-97b775368" target="_blank" rel="noopener"
+            >LinkedIn</a
+          >
+          <a class="btn" href="https://github.com/LuanRVR" target="_blank" rel="noopener">GitHub</a>
+          <a
+            class="btn"
+            href="Luan_Menezes_Resume_EN.pdf"
+            download
+            data-i18n="contact.resume"
+            data-i18n-attr="href:contact.resumeHref"
+            >Resume (PDF)</a
+          >
+          <a
+            class="btn"
+            href="Luan_Menezes_Curriculo_PT.pdf"
+            download
+            data-i18n="contact.resumeOther"
+            data-i18n-attr="href:contact.resumeOtherHref"
+            >Currículo em português (PDF)</a
+          >
+          <a class="btn" href="freelance.html" data-i18n="contact.freelance">Freelance projects</a>
+        </div>
+        <div class="secret" id="secret" hidden>
+          <h3 data-i18n="secret.title">You found the secret ☕</h3>
+          <p data-i18n="secret.text">Thanks for being curious. Let's talk there too:</p>
+          <ul class="secret-list">
+            <li data-secret-instagram-row>
+              <span class="mono" data-i18n="secret.instagram">Instagram</span
+              ><a data-secret-instagram target="_blank" rel="noopener"></a>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="wrap foot">
+      <p class="mono" data-i18n="footer.text">© 2026 Luan Menezes · built by hand, powered by coffee</p>
+      <p><a href="privacidade.html" data-i18n="footer.privacy">Privacy Policy</a></p>
+    </footer>
+
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>

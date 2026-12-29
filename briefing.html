@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-z9YMzjdXZD0pxjsyGMSCKyhQun0yIPV4mvSJ+y0wVmw=' 'sha256-i0g/YmJXauXeBgc4wWsRCkPaXL4iWlDQSHSq24zjesI=' 'sha256-Bovopmym0PLygGMm6G4EITXGRn5ftz2gQeKfvd7x6cY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; connect-src 'self' https://curriculo.lunveddjdlsj.workers.dev; font-src 'self'; base-uri 'self'; form-action 'self' https://curriculo.lunveddjdlsj.workers.dev" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Briefing · Luan Menezes</title>
+    <meta name="description" content="Envie os detalhes da sua loja para começarmos o projeto." />
+
+    <link rel="canonical" href="https://luanrvr.github.io/briefing" />
+    <meta property="og:title" content="Briefing · Luan Menezes" />
+    <meta property="og:description" content="Envie os detalhes da sua loja para preparar o projeto." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://luanrvr.github.io/briefing" />
+    <meta property="og:image" content="https://luanrvr.github.io/img/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Briefing · Luan Menezes" />
+    <meta name="twitter:description" content="Envie os detalhes da sua loja para preparar o projeto." />
+    <meta name="twitter:image" content="https://luanrvr.github.io/img/og.png" />
+    <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="js/theme-early.js"></script>
+  </head>
+  <body class="freela">
+    <a class="skip" href="#main">Pular para o conteúdo</a>
+    <header class="top">
+      <nav class="wrap nav" aria-label="Principal">
+        <a class="logo" href="index.html?lang=pt" aria-label="Luan Menezes"
+          ><svg class="mark" viewBox="3 6 59 52" width="50" height="44" aria-hidden="true">
+            <use href="img/marca-l.svg#m" /></svg
+          >luan</a
+        >
+        <div class="links">
+          <a href="freelance.html">Voltar aos serviços</a
+          ><button class="theme" type="button" aria-label="Alternar tema" title="Alternar tema" id="theme">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+              <path fill="currentColor" d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z" />
+            </svg>
+          </button>
+        </div>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="wrap">
+        <p class="eyebrow mono">vamos começar</p>
+        <h1>Briefing do seu projeto</h1>
+        <p class="section-lead">
+          Conte os detalhes da sua loja para preparar o site. Os campos com * são obrigatórios. Leva uns 10 minutos;
+          você pode pular o que não souber.
+        </p>
+        <div class="quote-fallback" id="b-fallback">
+          <noscript><p>O briefing precisa do JavaScript, que está desligado neste navegador.</p></noscript>
+          <p>Se o formulário não aparecer, fale comigo direto:</p>
+          <p class="cta">
+            <a
+              class="btn primary"
+              href="https://wa.me/5595991522429?text=Oi%2C%20Luan%21%20Vim%20pelo%20seu%20site%20e%20quero%20fazer%20o%20briefing%20do%20meu%20projeto."
+              >Falar no WhatsApp</a
+            ><a class="btn" href="mailto:luancandidato07@gmail.com">luancandidato07@gmail.com</a>
+          </p>
+        </div>
+        <form class="quote" id="briefing" method="post" action="" novalidate hidden>
+          <div class="draft-box">
+            <p>Suas respostas ficam salvas só neste aparelho até você enviar.</p>
+            <label
+              ><input type="checkbox" id="sem-rascunho" autocomplete="off" /> Não salvar rascunho neste aparelho</label
+            >
+            <button class="btn" type="button" id="apagar-rascunho">Apagar rascunho</button>
+            <p class="note" id="rascunho-info" role="status"></p>
+          </div>
+          <p id="step-progress" aria-live="polite"></p>
+          <progress id="step-bar" max="10" value="1" aria-label="Progresso do briefing"></progress>
+          <fieldset class="brief-step" data-step="0">
+            <legend>Loja</legend>
+            <p>Slogan e subtítulo aparecem no topo da sua loja.</p>
+            <div class="field">
+              <label for="b-negocio">Nome completo da loja *</label
+              ><input
+                id="b-negocio"
+                name="negocio"
+                placeholder="Ex.: Loja Aurora"
+                required
+                aria-describedby="b-error"
+              />
+            </div>
+            <div class="field">
+              <label for="b-nome_curto">Nome curto para o cabeçalho (opcional — pode deixar em branco)</label
+              ><input id="b-nome_curto" name="nome_curto" placeholder="Ex.: Aurora" />
+            </div>
+            <div class="field">
+              <label for="b-slogan">Slogan (opcional — pode deixar em branco)</label
+              ><input id="b-slogan" name="slogan" placeholder="Ex.: Seu brilho em cada ocasião" />
+            </div>
+            <div class="field">
+              <label for="b-slogan_linhas">Slogan dividido em linhas (opcional — pode deixar em branco)</label
+              ><input id="b-slogan_linhas" name="slogan_linhas" placeholder="Ex.: Seu brilho | em cada ocasião" />
+            </div>
+            <div class="field">
+              <label for="b-assinatura">Subtítulo sob o nome (opcional — pode deixar em branco)</label
+              ><input id="b-assinatura" name="assinatura" placeholder="Ex.: Aluguel de acessórios" />
+            </div>
+            <div class="field">
+              <label for="b-assinatura_contrato">Subtítulo no contrato (opcional — pode deixar em branco)</label
+              ><input id="b-assinatura_contrato" name="assinatura_contrato" placeholder="Ex.: Contrato de locação" />
+            </div>
+            <div class="field">
+              <label for="b-apresentacao">Texto de apresentação (opcional — pode deixar em branco)</label
+              ><input id="b-apresentacao" name="apresentacao" placeholder="Conte como quer apresentar a loja" />
+            </div>
+            <div class="field">
+              <label for="b-modo_admin">Nome na barra do painel (opcional — pode deixar em branco)</label
+              ><input id="b-modo_admin" name="modo_admin" placeholder="Ex.: Painel Aurora" />
+            </div>
+          </fieldset>
+          <fieldset class="brief-step" data-step="1" hidden>
+            <legend>Contato e endereço</legend>
+            <div class="field">
+              <label for="b-responsavel">Nome da responsável *</label
+              ><input
+                id="b-responsavel"
+                name="responsavel"
+                placeholder="Ex.: Ana Silva"
+                required
+                aria-describedby="b-error"
+              />
+            </div>
+            <div class="field">
+              <label for="b-contato">Seu WhatsApp ou e-mail para contato *</label
+              ><input
+                id="b-contato"
+                name="contato"
+                placeholder="Ex.: ana@example.com"
+                required
+                aria-describedby="b-error"
+              />
+            </div>
+            <div class="field">
+              <label for="b-whatsapp">WhatsApp público com DDD</label
+              ><input id="b-whatsapp" name="whatsapp" placeholder="Ex.: (11) 90000-0000" />
+            </div>
+            <div class="field">
+              <label for="b-email_loja">E-mail público da loja</label
+              ><input id="b-email_loja" name="email_loja" placeholder="Ex.: loja@example.com" />
+            </div>
+            <div class="field">
+              <label for="b-instagram">Instagram</label
+              ><input id="b-instagram" name="instagram" placeholder="Ex.: @loja" />
+            </div>
+            <div class="field">
+              <label for="b-razao">Razão social ou nome de quem aluga</label
+              ><input id="b-razao" name="razao" placeholder="Confirme com seu advogado" />
+            </div>
+            <div class="field">
+              <label for="b-documento">CPF ou CNPJ para documentos públicos</label
+              ><input id="b-documento" name="documento" placeholder="Confirme com seu advogado" />
+            </div>
+            <div class="field">
+              <label for="b-rua">Rua</label><input id="b-rua" name="rua" placeholder="Ex.: Rua das Flores" />
+            </div>
+            <div class="field">
+              <label for="b-numero">Número</label><input id="b-numero" name="numero" placeholder="Ex.: 12" />
+            </div>
+            <div class="field">
+              <label for="b-bairro">Bairro</label><input id="b-bairro" name="bairro" placeholder="Ex.: Centro" />
+            </div>
+            <div class="field">
+              <label for="b-cidade">Cidade</label><input id="b-cidade" name="cidade" placeholder="Ex.: Boa Vista" />
+            </div>
+            <div class="field">
+              <label for="b-uf">Estado (UF)</label><input id="b-uf" name="uf" placeholder="Ex.: RR" />
+            </div>
+            <div class="field">
+              <label for="b-cep">CEP</label><input id="b-cep" name="cep" placeholder="Ex.: 69300-000" />
+            </div>
+            <div class="field">
+              <label for="b-cidade_atendimento">Cidade de atendimento</label
+              ><input id="b-cidade_atendimento" name="cidade_atendimento" placeholder="Ex.: Boa Vista – RR" />
+            </div>
+            <div class="field">
+              <label for="b-fuso">Fuso horário</label
+              ><input id="b-fuso" name="fuso" placeholder="Ex.: America/Boa_Vista" />
+            </div>
+          </fieldset>
+          <fieldset class="brief-step" data-step="2" hidden>
+            <legend>Identidade visual</legend>
+            <div class="field">
+              <label for="b-logo">Link da logo e arquivos</label
+              ><input id="b-logo" name="logo" placeholder="Ex.: link de pasta compartilhada" />
+            </div>
+            <div class="field">
+              <label for="b-cores_claro">Cores para tema claro</label
+              ><input id="b-cores_claro" name="cores_claro" placeholder="Ex.: azul e branco ou códigos hexadecimais" />
+            </div>
+            <div class="field">
+              <label for="b-cores_escuro">Cores para tema escuro</label
+              ><input id="b-cores_escuro" name="cores_escuro" placeholder="Ex.: azul escuro e branco" />
+            </div>
+            <div class="field">
+              <label for="b-fonte_titulo">Fonte dos títulos</label
+              ><input id="b-fonte_titulo" name="fonte_titulo" placeholder="Ex.: Georgia; informe licença de uso" />
+            </div>
+            <div class="field">
+              <label for="b-fonte_texto">Fonte dos textos</label
+              ><input id="b-fonte_texto" name="fonte_texto" placeholder="Ex.: Arial; informe licença de uso" />
+            </div>
+          </fieldset>
+          <fieldset class="brief-step" data-step="3" hidden>
+            <legend>Pix e pagamento</legend>
+            <div class="field">
+              <label for="b-pix_chave">Chave Pix</label
+              ><input id="b-pix_chave" name="pix_chave" placeholder="Ex.: chave da loja" />
+            </div>
+            <div class="field">
+              <label for="b-pix_nome">Nome do recebedor Pix</label
+              ><input id="b-pix_nome" name="pix_nome" placeholder="Ex.: Loja Aurora" />
+            </div>
+            <div class="field">
+              <label for="b-pix_cidade">Cidade do recebedor Pix</label
+              ><input id="b-pix_cidade" name="pix_cidade" placeholder="Ex.: Boa Vista" />
+            </div>
+            <div class="field">
+              <label for="b-pagamento">Forma de pagamento</label
+              ><select id="b-pagamento" name="pagamento">
+                <option value="">Ainda não sei</option>
+                <option value="pix">Pix com confirmação manual</option>
+                <option value="infinitepay">InfinitePay</option>
+                <option value="mercadopago">Mercado Pago</option>
+              </select>
+            </div>
+          </fieldset>
+          <fieldset class="brief-step" data-step="4" hidden>
+            <legend>Regras do aluguel</legend>
+            <div class="field">
+              <label for="b-dias_antes">Dias antes para retirada</label
+              ><input id="b-dias_antes" name="dias_antes" placeholder="Ex.: 1" />
+            </div>
+            <div class="field">
+              <label for="b-dias_depois">Dias depois para devolução</label
+              ><input id="b-dias_depois" name="dias_depois" placeholder="Ex.: 2" />
+            </div>
+            <div class="field">
+              <label for="b-valor_alca">Valor da troca de alça</label
+              ><input id="b-valor_alca" name="valor_alca" placeholder="Ex.: 10" />
+            </div>
+            <div class="field">
+              <label for="b-extensao_taxa">Taxa de extensão</label
+              ><input id="b-extensao_taxa" name="extensao_taxa" placeholder="Ex.: 25" />
+            </div>
+            <div class="field">
+              <label for="b-extensao_max">Máximo de dias de extensão</label
+              ><input id="b-extensao_max" name="extensao_max" placeholder="Ex.: 10" />
+            </div>
+            <div class="field">
+              <label for="b-atraso_ate">Taxa de atraso até 10 dias</label
+              ><input id="b-atraso_ate" name="atraso_ate" placeholder="Ex.: 25" />
+            </div>
+            <div class="field">
+              <label for="b-atraso_acima">Taxa de atraso acima de 10 dias</label
+              ><input id="b-atraso_acima" name="atraso_acima" placeholder="Ex.: 25" />
+            </div>
+            <div class="field">
+              <label for="b-cancelamento_dias">Dias antes da entrega para cancelamento</label
+              ><input id="b-cancelamento_dias" name="cancelamento_dias" placeholder="Ex.: 5; confirme com advogado" />
+            </div>
+            <div class="field">
+              <label for="b-cancelamento_taxa">Taxa de cancelamento após o prazo</label
+              ><input id="b-cancelamento_taxa" name="cancelamento_taxa" placeholder="Ex.: 30; confirme com advogado" />
+            </div>
+            <div class="field">
+              <label for="b-minutos_pagamento">Tempo para pagar em minutos</label
+              ><input id="b-minutos_pagamento" name="minutos_pagamento" placeholder="Ex.: 30" />
+            </div>
+            <div class="field">
+              <label for="b-max_reservas">Máximo de reservas pendentes</label
+              ><input id="b-max_reservas" name="max_reservas" placeholder="Ex.: 2" />
+            </div>
+            <div class="field">
+              <label for="b-max_pecas">Máximo de peças por reserva</label
+              ><input id="b-max_pecas" name="max_pecas" placeholder="Ex.: 6" />
+            </div>
+            <div class="field">
+              <label for="b-regras">Outras regras</label
+              ><input id="b-regras" name="regras" placeholder="Ex.: feriados e dias fechados" />
+            </div>
+          </fieldset>
+          <fieldset class="brief-step" data-step="5" hidden>
+            <legend>Funções opcionais</legend>
+            <div class="field">
+              <label for="b-troca_alca">Troca de alça</label
+              ><select id="b-troca_alca" name="troca_alca">
+                <option value="">Ainda não sei</option>
+                <option value="sim">Sim</option>
+                <option value="nao">Não</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="b-campanha">Campanha do Instagram</label
+              ><select id="b-campanha" name="campanha">
+                <option value="">Ainda não sei</option>
+                <option value="sim">Sim</option>
+                <option value="nao">Não</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="b-compara_cores">Comparação de cores</label
+              ><select id="b-compara_cores" name="compara_cores">
+                <option value="">Ainda não sei</option>
+                <option value="sim">Sim</option>
+                <option value="nao">Não</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="b-dicas">Dicas de estilo</label
+              ><select id="b-dicas" name="dicas">
+                <option value="">Ainda não sei</option>
+                <option value="sim">Sim</option>
+                <option value="nao">Não</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="b-semijoias">Semijoias no catálogo</label
+              ><select id="b-semijoias" name="semijoias">
+                <option value="">Ainda não sei</option>
+                <option value="sim">Sim</option>
+                <option value="nao">Não</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="b-cores_modelo">Outras cores do modelo</label
+              ><select id="b-cores_modelo" name="cores_modelo">
+                <option value="">Ainda não sei</option>
+                <option value="sim">Sim</option>
+                <option value="nao">Não</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="b-avaliacoes_google">Avaliações do Google</label
+              ><select id="b-avaliacoes_google" name="avaliacoes_google">
+                <option value="">Ainda não sei</option>
+                <option value="sim">Sim</option>
+                <option value="nao">Não</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="b-analytics">Medição de visitas</label
+              ><select id="b-analytics" name="analytics">
+                <option value="">Ainda não sei</option>
+                <option value="sim">Sim</option>
+                <option value="nao">Não</option>
+              </select>
+            </div>
+          </fieldset>
+          <fieldset class="brief-step" data-step="6" hidden>
+            <legend>Catálogo</legend>
+            <div class="field">
+              <label for="b-quantidade">Quantidade aproximada de peças</label
+              ><input id="b-quantidade" name="quantidade" placeholder="Ex.: 50" />
+            </div>
+            <div class="field">
+              <label for="b-categorias">Categorias e coleções</label
+              ><input id="b-categorias" name="categorias" placeholder="Ex.: clutches, semijoias" />
+            </div>
+            <div class="field">
+              <label for="b-fotos">Link das fotos e lista de peças</label
+              ><input
+                id="b-fotos"
+                name="fotos"
+                placeholder="Identifique fotos por código e informe preços e descrições"
+              />
+            </div>
+            <div class="field">
+              <label for="b-destaques">Peças em destaque</label
+              ><input id="b-destaques" name="destaques" placeholder="Ex.: códigos das peças" />
+            </div>
+            <div class="field">
+              <label for="b-extras_conteudo">Imagens e textos de campanha, cores e dicas</label
+              ><input id="b-extras_conteudo" name="extras_conteudo" placeholder="Ex.: link da pasta" />
+            </div>
+          </fieldset>
+          <fieldset class="brief-step" data-step="7" hidden>
+            <legend>Domínio e contas</legend>
+            <div class="field">
+              <label for="b-dominio">Domínio desejado ou já comprado</label
+              ><input id="b-dominio" name="dominio" placeholder="Ex.: minhaloja.com.br" />
+            </div>
+            <div class="field">
+              <label for="b-renovacao">Quem cuidará da renovação?</label
+              ><input id="b-renovacao" name="renovacao" placeholder="Ex.: responsável da loja" />
+            </div>
+            <div class="field">
+              <label for="b-supabase">Conta Supabase criada e convite enviado?</label
+              ><select id="b-supabase" name="supabase">
+                <option value="">Ainda não sei</option>
+                <option value="sim">Sim</option>
+                <option value="nao">Não</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="b-gmail">Gmail da loja pronto?</label
+              ><select id="b-gmail" name="gmail">
+                <option value="">Ainda não sei</option>
+                <option value="sim">Sim</option>
+                <option value="nao">Não</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="b-google">Quer login com Google?</label
+              ><select id="b-google" name="google">
+                <option value="">Ainda não sei</option>
+                <option value="sim">Sim</option>
+                <option value="nao">Não</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="b-administradores">Nome e e-mail de quem administrará</label
+              ><input id="b-administradores" name="administradores" placeholder="Ex.: Ana, ana@example.com" />
+            </div>
+            <div class="field">
+              <label for="b-backup_responsavel">Responsável por guardar e conferir backups</label
+              ><input id="b-backup_responsavel" name="backup_responsavel" placeholder="Ex.: responsável da loja" />
+            </div>
+            <p class="note">
+              Não envie senhas, senhas de app, chaves de acesso ou tokens aqui. Combine um canal seguro com Luan para
+              compartilhar segredos.
+            </p>
+          </fieldset>
+          <fieldset class="brief-step" data-step="8" hidden>
+            <legend>Jurídico</legend>
+            <div class="field">
+              <label for="b-advogado">Tem advogado para revisar os documentos?</label
+              ><select id="b-advogado" name="advogado">
+                <option value="">Ainda não sei</option>
+                <option value="sim">Sim</option>
+                <option value="nao">Não</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="b-contrato">Contrato revisado ou link</label
+              ><input id="b-contrato" name="contrato" placeholder="Ex.: link do arquivo" />
+            </div>
+            <div class="field">
+              <label for="b-termos">Termos de uso revisados ou link</label
+              ><input id="b-termos" name="termos" placeholder="Ex.: link do arquivo" />
+            </div>
+            <div class="field">
+              <label for="b-privacidade_loja">Política de privacidade da loja revisada ou link</label
+              ><input id="b-privacidade_loja" name="privacidade_loja" placeholder="Ex.: link do arquivo" />
+            </div>
+            <div class="field">
+              <label for="b-legal_versao">Versão do contrato</label
+              ><input id="b-legal_versao" name="legal_versao" placeholder="Ex.: 1.0" />
+            </div>
+            <div class="field">
+              <label for="b-observacoes">Mais alguma informação?</label
+              ><input id="b-observacoes" name="observacoes" placeholder="Ex.: horários ou referências" />
+            </div>
+          </fieldset>
+          <fieldset class="brief-step" data-step="plano" hidden>
+            <legend>Plano e estimativa</legend>
+            <div id="simulador"></div>
+            <input type="hidden" name="simulacao" />
+          </fieldset>
+          <fieldset class="brief-step" data-step="9" hidden>
+            <legend>Revisar e enviar</legend>
+            <div id="review"></div>
+            <div class="field">
+              <label
+                ><input type="checkbox" name="consentimento" required aria-describedby="b-error" /> Li e concordo com a
+                <a href="privacidade.html">Política de Privacidade</a> *</label
+              >
+            </div>
+          </fieldset>
+          <div class="field" id="arquivos-area" hidden>
+            <label for="b-anexos">Anexar arquivos (PDF, JPG, PNG ou WEBP; até 10 MB no total)</label
+            ><input
+              id="b-anexos"
+              type="file"
+              multiple
+              accept=".pdf,.jpg,.jpeg,.png,.webp,application/pdf,image/jpeg,image/png,image/webp"
+            />
+            <p class="note" id="anexos-info">Por enquanto, envie os arquivos pelo WhatsApp.</p>
+          </div>
+          <input type="hidden" name="iniciado_em" />
+          <p class="hp" aria-hidden="true">
+            <label>Não preencha: <input name="site" tabindex="-1" autocomplete="off" /></label>
+          </p>
+          <p class="form-error" id="b-error" role="alert" hidden>Preencha os campos marcados com *.</p>
+          <p class="cta">
+            <button class="btn" type="button" id="previous" hidden>Voltar</button
+            ><button class="btn" type="button" id="next">Próxima etapa</button
+            ><button class="btn primary" type="submit" id="send" hidden>Enviar briefing</button>
+          </p>
+        </form>
+        <div class="quote-done" id="b-done" tabindex="-1" role="status" hidden>
+          <h2>Briefing recebido ☕</h2>
+          <p>Obrigado! Vou conferir os detalhes e entrar em contato.</p>
+          <p id="b-sem-arquivos" hidden>
+            <strong>Suas respostas foram salvas, mas não consegui confirmar a chegada dos arquivos.</strong> Mande-os
+            pelo WhatsApp, por favor.
+          </p>
+          <p><a class="btn" target="_blank" rel="noopener">Falar no WhatsApp</a></p>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap foot">
+      <p>
+        Luan Victor Vanderlei de Menezes · <a href="freelance.html">serviços</a> ·
+        <a href="ajuda.html">Área do cliente</a>
+      </p>
+      <p><a href="privacidade.html">Política de Privacidade</a></p>
+    </footer>
+    <script type="module" src="js/briefing.js"></script>
+  </body>
+</html>

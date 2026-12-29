@@ -1,0 +1,823 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-z9YMzjdXZD0pxjsyGMSCKyhQun0yIPV4mvSJ+y0wVmw=' 'sha256-i0g/YmJXauXeBgc4wWsRCkPaXL4iWlDQSHSq24zjesI=' 'sha256-Bovopmym0PLygGMm6G4EITXGRn5ftz2gQeKfvd7x6cY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; connect-src 'self' https://curriculo.lunveddjdlsj.workers.dev; font-src 'self'; base-uri 'self'; form-action 'self' https://curriculo.lunveddjdlsj.workers.dev" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Luan Menezes · Sites, lojas e sistemas sob medida</title>
+    <meta
+      name="description"
+      content="Desenvolvo sites, lojas online e sistemas sob medida para pequenos negócios: do pedido ao site no ar, com painel para você administrar."
+    />
+
+    <link rel="canonical" href="https://luanrvr.github.io/freelance" />
+    <meta
+      property="og:title"
+      content="Luan Menezes · Sites e sistemas para negócios"
+      data-i18n-attr="content:freela.ogTitle"
+    />
+    <meta
+      property="og:description"
+      content="Sites, lojas online e sistemas sob medida para pequenos negócios."
+      data-i18n-attr="content:freela.ogDescription"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://luanrvr.github.io/freelance" />
+    <meta property="og:image" content="https://luanrvr.github.io/img/og-freelance.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Luan Menezes · Sites e sistemas para negócios"
+      data-i18n-attr="content:freela.ogTitle"
+    />
+    <meta
+      name="twitter:description"
+      content="Sites, lojas online e sistemas sob medida para pequenos negócios."
+      data-i18n-attr="content:freela.ogDescription"
+    />
+    <meta name="twitter:image" content="https://luanrvr.github.io/img/og-freelance.png" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "Luan Victor Vanderlei de Menezes",
+        "url": "https://luanrvr.github.io/freelance",
+        "image": "https://luanrvr.github.io/img/og-freelance.png"
+      }
+    </script>
+    <meta name="theme-color" content="#0b3d91" />
+    <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />
+    <link rel="preload" href="fonts/fraunces-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="js/theme-early.js"></script>
+  </head>
+  <body class="freela">
+    <a class="skip" href="#main" data-i18n="a11y.skip">Pular para o conteúdo</a>
+    <p class="sr-only" id="announcer" aria-live="polite"></p>
+    <div class="loader" id="loader" role="status" aria-live="polite" hidden>
+      <div class="loader-cup" aria-hidden="true">
+        <span class="loader-fill"></span><span class="loader-handle"></span>
+      </div>
+      <p class="mono" data-loader-text></p>
+    </div>
+    <div class="progress" id="progress" aria-hidden="true"></div>
+
+    <header class="top">
+      <nav class="wrap nav" aria-label="Principal" data-i18n-attr="aria-label:a11y.mainNav">
+        <a class="logo" href="index.html?lang=pt" aria-label="Luan Menezes"
+          ><svg class="mark" viewBox="3 6 59 52" width="50" height="44" aria-hidden="true">
+            <use href="img/marca-l.svg#m" /></svg
+          >luan</a
+        >
+        <div class="links">
+          <a href="#vitrine" data-i18n="work.navShowcase">Vitrine</a>
+          <a href="#planos" data-i18n="work.navPlans">Planos</a>
+          <a href="#como" data-i18n="work.navHow">Como funciona</a>
+
+          <!-- Espaço reservado para a futura área de Apps. -->
+          <a href="#perguntas" data-i18n="work.navFaq">Perguntas</a>
+          <a href="ajuda.html" data-i18n="work.navClients">Área do cliente</a>
+          <a class="nav-cta" href="#orcamento" data-i18n="freela.quoteCta">Pedir orçamento</a>
+          <button class="lang" type="button" id="lang" aria-label="Idioma: português. Mudar para inglês">
+            <span class="lang-opt" data-lang="pt" lang="pt-BR"
+              ><svg class="flag flag-br" viewBox="0 0 28 20" width="28" height="20" aria-hidden="true">
+                <rect width="28" height="20" fill="#009b3a" />
+                <path d="M14 2.2 25.8 10 14 17.8 2.2 10z" fill="#fedf00" />
+                <circle cx="14" cy="10" r="4.6" fill="#002776" />
+                <path d="M9.5 9.1c3.2-1 6.4-.6 9 1.2" stroke="#fff" stroke-width=".9" fill="none" /></svg
+              >PT-BR</span
+            ><span class="lang-opt" data-lang="en" lang="en"
+              ><svg class="flag flag-us" viewBox="0 0 28 20" width="28" height="20" aria-hidden="true">
+                <rect width="28" height="20" fill="#fff" />
+                <rect y="0.00" width="28" height="1.54" fill="#b22234" />
+                <rect y="3.08" width="28" height="1.54" fill="#b22234" />
+                <rect y="6.15" width="28" height="1.54" fill="#b22234" />
+                <rect y="9.23" width="28" height="1.54" fill="#b22234" />
+                <rect y="12.31" width="28" height="1.54" fill="#b22234" />
+                <rect y="15.38" width="28" height="1.54" fill="#b22234" />
+                <rect y="18.46" width="28" height="1.54" fill="#b22234" />
+                <rect width="11.6" height="10.8" fill="#3c3b6e" />
+                <circle cx="1.3" cy="1.3" r=".45" fill="#fff" />
+                <circle cx="3.4" cy="1.3" r=".45" fill="#fff" />
+                <circle cx="5.5" cy="1.3" r=".45" fill="#fff" />
+                <circle cx="7.6" cy="1.3" r=".45" fill="#fff" />
+                <circle cx="9.7" cy="1.3" r=".45" fill="#fff" />
+                <circle cx="1.3" cy="3.4" r=".45" fill="#fff" />
+                <circle cx="3.4" cy="3.4" r=".45" fill="#fff" />
+                <circle cx="5.5" cy="3.4" r=".45" fill="#fff" />
+                <circle cx="7.6" cy="3.4" r=".45" fill="#fff" />
+                <circle cx="9.7" cy="3.4" r=".45" fill="#fff" />
+                <circle cx="1.3" cy="5.5" r=".45" fill="#fff" />
+                <circle cx="3.4" cy="5.5" r=".45" fill="#fff" />
+                <circle cx="5.5" cy="5.5" r=".45" fill="#fff" />
+                <circle cx="7.6" cy="5.5" r=".45" fill="#fff" />
+                <circle cx="9.7" cy="5.5" r=".45" fill="#fff" />
+                <circle cx="1.3" cy="7.6" r=".45" fill="#fff" />
+                <circle cx="3.4" cy="7.6" r=".45" fill="#fff" />
+                <circle cx="5.5" cy="7.6" r=".45" fill="#fff" />
+                <circle cx="7.6" cy="7.6" r=".45" fill="#fff" />
+                <circle cx="9.7" cy="7.6" r=".45" fill="#fff" />
+                <circle cx="1.3" cy="9.7" r=".45" fill="#fff" />
+                <circle cx="3.4" cy="9.7" r=".45" fill="#fff" />
+                <circle cx="5.5" cy="9.7" r=".45" fill="#fff" />
+                <circle cx="7.6" cy="9.7" r=".45" fill="#fff" />
+                <circle cx="9.7" cy="9.7" r=".45" fill="#fff" /></svg
+              >EN</span
+            >
+          </button>
+          <button
+            class="theme"
+            type="button"
+            aria-label="Alternar tema"
+            title="Alternar tema"
+            data-i18n-attr="aria-label:a11y.theme;title:a11y.theme"
+            id="theme"
+          >
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+              <path fill="currentColor" d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z" />
+            </svg>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="wrap f-hero">
+        <div class="f-hero-text">
+          <div class="f-who">
+            <img src="luan.webp" width="56" height="56" alt="" />
+            <p>
+              <b>Luan Menezes</b><span data-i18n="freela.eyebrow">freelance · atendo todo o Brasil, 100% online</span>
+            </p>
+            <svg class="f-cup" viewBox="0 0 150 150" width="64" height="64" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M29 62c2 39 13 58 45 59 32 0 43-22 44-59M30 62c22 5 63 6 88 0M118 71c27-8 27 28-2 29M25 130c27 5 73 5 101-2"
+                />
+                <path d="M58 46c-9-12 9-18 0-32M82 46c-9-12 9-18 0-32" opacity=".6" />
+              </g>
+            </svg>
+          </div>
+          <h1 data-i18n="freela.title">Eu crio o site, a loja ou o sistema <em>do seu negócio</em>.</h1>
+          <p class="lead" data-i18n="freela.lead">
+            Para pequenos negócios: site profissional, loja online com reserva e pagamento ou sistema sob medida, com
+            painel para você administrar.
+          </p>
+          <p class="cta">
+            <a
+              class="btn primary"
+              href="https://wa.me/5595991522429?text=Oi%2C%20Luan%21%20Vim%20pelo%20seu%20site%20e%20quero%20conversar%20sobre%20um%20projeto%20para%20o%20meu%20neg%C3%B3cio."
+              data-i18n-attr="href:freela.whats.href"
+              ><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+                <path
+                  fill="currentColor"
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"
+                /></svg
+              ><span data-i18n="freela.whats.cta">Falar no WhatsApp</span></a
+            ><a class="btn" href="#orcamento" data-i18n="freela.quoteCta">Pedir orçamento</a>
+          </p>
+        </div>
+        <div class="f-hero-shots" aria-hidden="true">
+          <img
+            src="img/site-allogare.webp"
+            srcset="img/site-allogare-720.webp 720w, img/site-allogare.webp 960w"
+            sizes="(max-width: 760px) calc(100vw - 66px), 480px"
+            width="960"
+            height="600"
+            loading="lazy"
+            decoding="async"
+            alt=""
+          /><img
+            src="img/site-reclutch.webp"
+            srcset="img/site-reclutch-720.webp 720w, img/site-reclutch.webp 960w"
+            sizes="(max-width: 760px) calc(100vw - 66px), 480px"
+            width="960"
+            height="600"
+            loading="lazy"
+            decoding="async"
+            alt=""
+          />
+        </div>
+      </section>
+
+      <section class="wrap" id="vitrine">
+        <h2><span class="num mono">01</span><span data-i18n="freela.show.title">Projetos reais</span></h2>
+        <p class="section-lead" data-i18n="freela.show.lead">
+          Lojas e sistemas adaptados às necessidades de cada projeto.
+        </p>
+        <div class="showcase-grid">
+          <article class="card showcase-card">
+            <div class="shot">
+              <img
+                src="img/site-allogare.webp"
+                srcset="img/site-allogare-720.webp 720w, img/site-allogare.webp 960w"
+                sizes="(max-width: 760px) calc(100vw - 66px), 480px"
+                width="960"
+                height="600"
+                loading="lazy"
+                decoding="async"
+                alt=""
+              />
+            </div>
+            <h3>Allogare <span class="status live" data-i18n="freela.show.live">No ar</span></h3>
+            <p data-i18n="freela.show.allogare">
+              47 aluguéis entre 17/10 e 26/12/2026 e mais de 2.300 visitas desde 21/10/2026.
+            </p>
+            <ul class="chips" aria-label="Destaques" data-i18n-attr="aria-label:freela.highlights">
+              <li>Boa Vista/RR</li>
+              <li data-i18n="freela.show.byDate">Reserva por data</li>
+              <li>Pix</li>
+              <li data-i18n="freela.show.contract">Contrato digital</li>
+            </ul>
+            <p class="card-links">
+              <a
+                class="go"
+                href="https://allogareclutches.com.br"
+                aria-label="Ver o site: Allogare"
+                data-i18n-attr="aria-label:freela.visit.allogare"
+                data-i18n="freela.show.visit"
+                >Ver o site <span aria-hidden="true">↗</span></a
+              ><a
+                class="more"
+                href="/projetos#allogare"
+                aria-label="Ver detalhes: Allogare"
+                data-i18n-attr="aria-label:freela.details.allogare"
+                data-i18n="freela.show.details"
+                >Ver detalhes</a
+              >
+            </p>
+          </article>
+          <article class="card showcase-card">
+            <div class="shot">
+              <img
+                src="img/site-reclutch.webp"
+                srcset="img/site-reclutch-720.webp 720w, img/site-reclutch.webp 960w"
+                sizes="(max-width: 760px) calc(100vw - 66px), 480px"
+                width="960"
+                height="600"
+                loading="lazy"
+                decoding="async"
+                alt=""
+              />
+            </div>
+            <h3>Reclutch <span class="status live" data-i18n="freela.show.live">No ar</span></h3>
+            <p data-i18n="freela.show.reclutch">
+              Loja com identidade própria e um círculo cromático que ajuda a combinar a bolsa com o vestido.
+            </p>
+            <ul class="chips" aria-label="Destaques" data-i18n-attr="aria-label:freela.highlights">
+              <li>Poços de Caldas/MG</li>
+              <li data-i18n="freela.show.wheel">Círculo cromático</li>
+              <li data-i18n="freela.show.bookings">Reservas</li>
+            </ul>
+            <p class="card-links">
+              <a
+                class="go"
+                href="https://reclutch.com.br"
+                aria-label="Ver o site: Reclutch"
+                data-i18n-attr="aria-label:freela.visit.reclutch"
+                data-i18n="freela.show.visit"
+                >Ver o site <span aria-hidden="true">↗</span></a
+              ><a
+                class="more"
+                href="/projetos#reclutch"
+                aria-label="Ver detalhes: Reclutch"
+                data-i18n-attr="aria-label:freela.details.reclutch"
+                data-i18n="freela.show.details"
+                >Ver detalhes</a
+              >
+            </p>
+          </article>
+          <article class="card showcase-card">
+            <div class="shot">
+              <img
+                src="img/site-switch.webp"
+                srcset="img/site-switch-720.webp 720w, img/site-switch.webp 960w"
+                sizes="(max-width: 760px) calc(100vw - 66px), 480px"
+                width="960"
+                height="600"
+                loading="lazy"
+                decoding="async"
+                alt=""
+              />
+            </div>
+            <h3>Switch Clutch <span class="status" data-i18n="work.switch.status">Em andamento</span></h3>
+            <p data-i18n="work.switch.stage">Em fase final: domínio e pagamentos sendo ligados.</p>
+            <ul class="chips" aria-label="Destaques" data-i18n-attr="aria-label:freela.highlights">
+              <li>São Luís/MA</li>
+              <li>Mercado Pago</li>
+              <li data-i18n="freela.show.emails">E-mails automáticos</li>
+            </ul>
+            <p class="card-links">
+              <a
+                class="more"
+                href="/projetos#switch"
+                aria-label="Ver detalhes: Switch Clutch"
+                data-i18n-attr="aria-label:freela.details.switch"
+                data-i18n="freela.show.details"
+                >Ver detalhes</a
+              >
+            </p>
+          </article>
+          <article class="card showcase-card">
+            <div class="shot">
+              <img
+                src="img/site-sorriso.webp"
+                srcset="img/site-sorriso-720.webp 720w, img/site-sorriso.webp 1280w"
+                sizes="(max-width: 760px) calc(100vw - 66px), 480px"
+                width="1280"
+                height="800"
+                loading="lazy"
+                decoding="async"
+                alt=""
+              />
+            </div>
+            <h3>Sorriso Controle <span class="status" data-i18n="freela.show.clinic">Exemplo de clínica</span></h3>
+            <p data-i18n="freela.show.sorriso">
+              Controle de orçamento para clínica odontológica, com alertas antes de a verba acabar.
+            </p>
+            <p class="note" data-i18n="freela.show.testData">Imagem do modo de teste, com dados fictícios.</p>
+            <ul class="chips" aria-label="Destaques" data-i18n-attr="aria-label:freela.highlights">
+              <li data-i18n="freela.show.alerts">Alertas</li>
+              <li data-i18n="freela.feat.reports">Relatórios</li>
+              <li>LGPD</li>
+            </ul>
+            <p class="card-links">
+              <a
+                class="more"
+                href="/projetos#sorriso"
+                aria-label="Ver detalhes: Sorriso Controle"
+                data-i18n-attr="aria-label:freela.details.sorriso"
+                data-i18n="freela.show.details"
+                >Ver detalhes</a
+              >
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="wrap" id="servicos">
+        <h2><span class="num mono">02</span><span data-i18n="freela.do.title">O que eu faço</span></h2>
+        <div class="grid four">
+          <article class="card">
+            <h3 data-i18n="freela.do.site">Site para o seu negócio</h3>
+            <p data-i18n="freela.do.siteText">
+              Página profissional com seus serviços, fotos, localização e botão de WhatsApp. Abre rápido no celular e
+              fica pronta para o Google com Search Console e sitemap.
+            </p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="freela.do.store">Loja ou catálogo online</h3>
+            <p data-i18n="freela.do.storeText">
+              Venda, aluguel ou reserva pelo site: catálogo, carrinho, pagamento por Pix ou Mercado Pago e e-mails
+              automáticos.
+            </p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="freela.do.system">Sistema sob medida</h3>
+            <p data-i18n="freela.do.systemText">
+              Troque a planilha por um sistema: cadastros, controle, alertas, relatórios e acesso separado para cada
+              pessoa da equipe.
+            </p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="freela.do.care">Manutenção e melhorias</h3>
+            <p data-i18n="freela.do.careText">
+              Ajustes, novas funções, backup e acompanhamento depois do lançamento, para o site continuar crescendo com
+              você.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="wrap" id="como">
+        <h2><span class="num mono">03</span><span data-i18n="freela.how.title">Como funciona</span></h2>
+        <ol class="steps">
+          <li>
+            <b data-i18n="freela.how.1">Conversa</b
+            ><span data-i18n="freela.how.1t">Você me conta do negócio e do que precisa, sem compromisso.</span>
+          </li>
+          <li>
+            <b data-i18n="freela.how.2">Proposta</b
+            ><span data-i18n="freela.how.2t">Combinamos o projeto, assinamos o contrato e você paga 50%.</span>
+          </li>
+          <li>
+            <b data-i18n="freela.how.3">Construção com prévia</b
+            ><span data-i18n="freela.how.3t"
+              >Você envia os materiais, acompanha pela prévia e pede os ajustes visuais.</span
+            >
+          </li>
+          <li>
+            <b data-i18n="freela.how.4">No ar, com manutenção</b
+            ><span data-i18n="freela.how.4t"
+              >Treinamento, os 50% restantes na entrega e manutenção a partir do mês seguinte.</span
+            >
+          </li>
+        </ol>
+      </section>
+
+      <section class="wrap" id="planos">
+        <h2><span class="num mono">04</span><span data-i18n="freela.plan.title">Planos e valores</span></h2>
+        <p class="price-note" data-i18n="freela.plan.currency"></p>
+        <div class="price-cards">
+          <article class="card">
+            <p class="tag mono" data-i18n="freela.plan.tag">Criação do site</p>
+            <h3 data-i18n="freela.plan.full">Loja completa</h3>
+            <p class="plan-price" data-i18n="freela.plan.from">
+              A partir de R$ <span data-preco="criacao">1.500</span>
+            </p>
+            <p data-i18n="freela.plan.fullText">
+              Com a marca do seu negócio e treinamento. O valor é conversado e pode diminuir conforme o projeto.
+            </p>
+            <p data-i18n="freela.plan.fullTerms">
+              50% na assinatura e 50% na entrega, por Pix ou transferência. Até 30 dias, com treinamento e 2 rodadas de
+              ajustes visuais.
+            </p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="freela.plan.essential">Essencial</h3>
+            <p class="plan-price" data-i18n="freela.plan.essentialPrice">
+              R$ <span data-preco="essencial.mensal">100</span> <small>/mês</small>
+            </p>
+            <p data-i18n="freela.plan.essentialText">
+              Hospedagem, banco de dados, backups diários, atualizações, estatísticas e suporte por WhatsApp até 1
+              h/mês. Você atualiza o catálogo.
+            </p>
+            <p data-i18n="freela.plan.essentialYear">
+              Anual: R$ <span data-preco="essencial.anual">1.100</span>, com 1 mês grátis.
+            </p>
+            <p data-i18n="freela.plan.due">Mensalidade vence todo dia <span data-preco="vencimentoDia">10</span>.</p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="freela.plan.complete">Completo</h3>
+            <p class="plan-price" data-i18n="freela.plan.completePrice">
+              R$ <span data-preco="completo.mensal">150</span> <small>/mês</small>
+            </p>
+            <p data-i18n="freela.plan.completeText">
+              Tudo do Essencial, mais atualização do catálogo por mim (até 20 peças/mês), relatório mensal com sugestões
+              e atendimento prioritário até 3 h/mês.
+            </p>
+            <p data-i18n="freela.plan.completeYear">
+              Anual: R$ <span data-preco="completo.anual">1.650</span>, com 1 mês grátis.
+            </p>
+            <p data-i18n="freela.plan.due">Mensalidade vence todo dia <span data-preco="vencimentoDia">10</span>.</p>
+          </article>
+        </div>
+        <div class="investment-summary">
+          <h3 data-i18n="freela.sum.title">Resumo do investimento</h3>
+          <p data-i18n="freela.sum.build">
+            Criação a partir de R$ <span data-preco="criacao">1.500</span>: 50% na assinatura e 50% na entrega. O valor
+            é conversado e pode diminuir conforme o projeto.
+          </p>
+          <p data-i18n="freela.sum.care">
+            Manutenção mínima de <span data-preco="minimoMeses">6</span> meses: Essencial R$
+            <span data-preco="essencial.mensal">100</span>/mês ou Completo R$
+            <span data-preco="completo.mensal">150</span>/mês, com mensalidade vencendo todo dia
+            <span data-preco="vencimentoDia">10</span>. Domínio: cerca de R$ <span data-preco="dominio">40</span>/ano,
+            em nome do cliente.
+          </p>
+          <p data-i18n="freela.sum.fees">
+            Taxas da maquininha/gateway de pagamento online, quando houver, são cobradas pelo provedor.
+          </p>
+        </div>
+        <p data-i18n="freela.plan.start">
+          A manutenção começa no mês seguinte à entrega, com prazo mínimo de
+          <span data-preco="minimoMeses">6</span> meses.
+        </p>
+        <p data-i18n="freela.plan.other">
+          Sites e sistemas para outros negócios: orçamento conforme o projeto; me conte o que precisa.
+        </p>
+        <p class="cta">
+          <a class="btn primary only-pt" href="briefing.html">Simular valores no briefing</a
+          ><a class="btn" href="#orcamento" data-i18n="freela.plan.tell">Contar sobre meu projeto</a>
+        </p>
+        <p class="note only-pt">O simulador fica na etapa “Plano e estimativa”, perto do fim do briefing.</p>
+        <details class="included-details">
+          <summary data-i18n="freela.inc.title">O que vem incluso</summary>
+          <div class="included-grid">
+            <div>
+              <h4 data-i18n="freela.inc.store">Loja online</h4>
+              <ul class="ticks">
+                <li data-i18n="freela.inc.s1">Catálogo por categorias</li>
+                <li data-i18n="freela.inc.s2">Página de cada peça com fotos e valor</li>
+                <li data-i18n="freela.inc.s3">Calendário de disponibilidade</li>
+                <li data-i18n="freela.inc.s4">Reserva que chega no WhatsApp</li>
+                <li data-i18n="freela.inc.s5">E-mail de confirmação automático</li>
+                <li data-i18n="freela.inc.s6">Funciona bem no celular</li>
+                <li data-i18n="freela.inc.s7">Seguro e rápido</li>
+              </ul>
+            </div>
+            <div>
+              <h4 data-i18n="freela.inc.panel">Painel da dona</h4>
+              <ul class="ticks">
+                <li data-i18n="freela.inc.p1">Cadastrar peças e fotos</li>
+                <li data-i18n="freela.inc.p2">Gestão de reservas e bloqueio de datas</li>
+                <li data-i18n="freela.inc.p3">Mais de um administrador</li>
+                <li data-i18n="freela.inc.p4">Estatísticas</li>
+                <li data-i18n="freela.inc.p5">Treinamento na entrega</li>
+              </ul>
+            </div>
+            <div>
+              <h4 data-i18n="freela.inc.brand">Marca e Google</h4>
+              <ul class="ticks">
+                <li data-i18n="freela.inc.b1">Logo, cores e fontes da marca</li>
+                <li data-i18n="freela.inc.b2">Login com Google</li>
+                <li data-i18n="freela.inc.b3">Peças salvas e sacola</li>
+                <li data-i18n="freela.inc.b4">Ícones de Instagram e WhatsApp</li>
+                <li data-i18n="freela.inc.b5">Pronto para o Google (Search Console e sitemap)</li>
+              </ul>
+            </div>
+          </div>
+          <div class="extras">
+            <h3 data-i18n="freela.inc.extras">Diferenciais sem custo extra</h3>
+            <ul class="ticks">
+              <li data-i18n="freela.inc.e1">Pagamento online Pix e cartão</li>
+              <li data-i18n="freela.inc.e2">Contrato digital em PDF com extensão de prazo</li>
+              <li data-i18n="freela.inc.e3">Aluguel presencial com caixa no painel</li>
+            </ul>
+          </div>
+        </details>
+        <p><a href="/ajuda" data-i18n="freela.panelTutorial">Veja como o lojista usa o painel (vídeos)</a></p>
+        <p class="note" data-i18n="freela.plan.note">
+          Domínio: cerca de R$ <span data-preco="dominio">40</span>/ano, em nome do cliente. Sites e sistemas de outro
+          tipo têm orçamento próprio.
+        </p>
+      </section>
+
+      <section class="wrap" id="perguntas">
+        <h2><span class="num mono">05</span><span data-i18n="freela.faq.title">Perguntas frequentes</span></h2>
+        <div class="faq">
+          <details>
+            <summary data-i18n="freela.faq.1">Quanto tempo leva?</summary>
+            <p data-i18n="freela.faq.1a">
+              A loja completa é entregue em até 30 dias, com treinamento e duas rodadas de ajustes visuais.
+            </p>
+          </details>
+          <details>
+            <summary data-i18n="freela.faq.2">Preciso ter domínio (.com.br) e hospedagem?</summary>
+            <p data-i18n="freela.faq.2a">
+              Não. Eu ajudo a registrar o domínio no seu nome (cerca de R$ <span data-preco="dominio">40</span> por
+              ano); a hospedagem está incluída na manutenção.
+            </p>
+          </details>
+          <details>
+            <summary data-i18n="freela.faq.3">O que eu preciso enviar?</summary>
+            <p data-i18n="freela.faq.3a">
+              Logo e cores da marca, fotos, lista das peças e as regras da loja. O briefing pergunta tudo por etapas,
+              leva uns 10 minutos e você pode pular o que não souber.
+            </p>
+          </details>
+          <details>
+            <summary data-i18n="freela.faq.4">Como funciona a manutenção?</summary>
+            <p data-i18n="freela.faq.4a">
+              Começa no mês seguinte à entrega, com prazo mínimo de <span data-preco="minimoMeses">6</span> meses.
+              Escolha o Essencial (R$ <span data-preco="essencial.mensal">100</span>/mês) ou o Completo (R$
+              <span data-preco="completo.mensal">150</span>/mês).
+            </p>
+          </details>
+          <details>
+            <summary data-i18n="freela.faq.5">Como eu pago?</summary>
+            <p data-i18n="freela.faq.5a">
+              50% na assinatura e 50% na entrega, por Pix ou transferência. A mensalidade da manutenção vence todo dia
+              <span data-preco="vencimentoDia">10</span>.
+            </p>
+          </details>
+          <details>
+            <summary data-i18n="freela.faq.6">Vou aparecer no Google?</summary>
+            <p data-i18n="freela.faq.6a">
+              Configuro Google Search Console, mapa do site e as informações usadas nas buscas. A indexação e a posição
+              nos resultados dependem do Google e não podem ser garantidas.
+            </p>
+          </details>
+          <details>
+            <summary data-i18n="freela.faq.7">Tem contrato?</summary>
+            <p data-i18n="freela.faq.7a">
+              Sim. Todo projeto tem contrato de prestação de serviços com escopo, prazo, valor e o que acontece depois
+              da entrega.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <section class="wrap" id="orcamento">
+        <h2><span class="num mono">06</span><span data-i18n="freela.form.title">Pedido rápido</span></h2>
+        <p class="section-lead" data-i18n="freela.form.lead">
+          Responda em 2 minutos. Eu leio e te chamo para continuar a conversa.
+        </p>
+        <p class="brief-link only-pt"><a href="briefing.html">Prefere detalhar? Briefing completo (~10 min)</a></p>
+        <div class="quote-fallback" id="q-fallback">
+          <noscript><p>O formulário precisa do JavaScript, que está desligado neste navegador.</p></noscript>
+          <p>Se o formulário não aparecer, fale comigo direto:</p>
+          <p class="cta">
+            <a
+              class="btn primary"
+              href="https://wa.me/5595991522429?text=Oi%2C%20Luan%21%20Vim%20pelo%20seu%20site%20e%20quero%20conversar%20sobre%20um%20projeto%20para%20o%20meu%20neg%C3%B3cio."
+              >Falar no WhatsApp</a
+            ><a class="btn" href="mailto:luancandidato07@gmail.com">luancandidato07@gmail.com</a>
+          </p>
+        </div>
+        <form class="quote" id="quote" method="post" action="" novalidate hidden>
+          <div class="field">
+            <label for="q-name" data-i18n="freela.form.name">Seu nome *</label>
+            <input id="q-name" name="nome" required aria-describedby="q-error" autocomplete="name" />
+          </div>
+          <div class="field">
+            <label for="q-contact" data-i18n="freela.form.contact">WhatsApp ou e-mail *</label>
+            <input id="q-contact" name="contato" required aria-describedby="q-error" autocomplete="tel" />
+          </div>
+          <div class="field">
+            <label for="q-business" data-i18n="freela.form.business">Nome e ramo do negócio</label>
+            <input
+              id="q-business"
+              name="negocio"
+              placeholder="Ex.: Doce Mel, confeitaria"
+              data-i18n-attr="placeholder:freela.form.businessEx"
+            />
+          </div>
+          <fieldset class="field">
+            <legend data-i18n="freela.form.need">O que você precisa? *</legend>
+            <div class="options">
+              <label
+                ><input type="radio" name="tipo" value="Site para o negócio" required aria-describedby="q-error" />
+                <span data-i18n="freela.need.site">Site para o negócio</span></label
+              >
+              <label
+                ><input type="radio" name="tipo" value="Loja ou catálogo online" />
+                <span data-i18n="freela.need.store">Loja ou catálogo online</span></label
+              >
+              <label
+                ><input type="radio" name="tipo" value="Sistema sob medida" />
+                <span data-i18n="freela.need.system">Sistema sob medida</span></label
+              >
+              <label
+                ><input type="radio" name="tipo" value="Melhorar um site que já tenho" />
+                <span data-i18n="freela.need.improve">Melhorar um site que já tenho</span></label
+              >
+              <label
+                ><input type="radio" name="tipo" value="Outro" />
+                <span data-i18n="freela.need.other">Outro</span></label
+              >
+            </div>
+          </fieldset>
+          <fieldset class="field">
+            <legend data-i18n="freela.form.have">O que você já tem?</legend>
+            <div class="options">
+              <label
+                ><input type="checkbox" name="tem" value="Logo" /> <span data-i18n="freela.have.logo">Logo</span></label
+              >
+              <label
+                ><input type="checkbox" name="tem" value="Fotos dos produtos/serviços" />
+                <span data-i18n="freela.have.photos">Fotos</span></label
+              >
+              <label
+                ><input type="checkbox" name="tem" value="Domínio (.com.br)" />
+                <span data-i18n="freela.have.domain">Domínio</span></label
+              >
+              <label
+                ><input type="checkbox" name="tem" value="Instagram ativo" />
+                <span data-i18n="freela.have.instagram">Instagram ativo</span></label
+              >
+              <label
+                ><input type="checkbox" name="tem" value="Site atual" />
+                <span data-i18n="freela.have.site">Site atual</span></label
+              >
+            </div>
+          </fieldset>
+          <fieldset class="field">
+            <legend data-i18n="freela.form.features">Funções que você imagina</legend>
+            <div class="options">
+              <label
+                ><input type="checkbox" name="funcoes" value="Pagamento online (Pix/cartão)" />
+                <span data-i18n="freela.feat.pay">Pagamento online</span></label
+              >
+              <label
+                ><input type="checkbox" name="funcoes" value="Agendamento ou reserva" />
+                <span data-i18n="freela.feat.book">Agendamento ou reserva</span></label
+              >
+              <label
+                ><input type="checkbox" name="funcoes" value="Painel para eu editar" />
+                <span data-i18n="freela.feat.panel">Painel para eu editar</span></label
+              >
+              <label
+                ><input type="checkbox" name="funcoes" value="Login de clientes" />
+                <span data-i18n="freela.feat.login">Login de clientes</span></label
+              >
+              <label
+                ><input type="checkbox" name="funcoes" value="Relatórios" />
+                <span data-i18n="freela.feat.reports">Relatórios</span></label
+              >
+            </div>
+          </fieldset>
+          <div class="field half">
+            <label for="q-deadline" data-i18n="freela.form.when">Para quando?</label>
+            <select id="q-deadline" name="prazo">
+              <option value="Sem pressa" data-i18n="freela.when.any">Sem pressa</option>
+              <option value="Em até 1 mês" data-i18n="freela.when.1">Em até 1 mês</option>
+              <option value="Em até 2 meses" data-i18n="freela.when.2">Em até 2 meses</option>
+              <option value="Tenho uma data específica" data-i18n="freela.when.date">Tenho uma data específica</option>
+            </select>
+          </div>
+          <div class="field half">
+            <label for="q-budget" data-i18n="freela.form.budget">Quanto pensa investir?</label>
+            <select id="q-budget" name="investimento">
+              <option value="Ainda não sei" data-i18n="freela.money.unsure">Ainda não sei</option>
+              <option value="Até R$ 1.500" data-i18n="freela.money.1">Até R$ 1.500</option>
+              <option value="R$ 1.500 a R$ 3.000" data-i18n="freela.money.2">R$ 1.500 a R$ 3.000</option>
+              <option value="Acima de R$ 3.000" data-i18n="freela.money.3">Acima de R$ 3.000</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="q-desc" data-i18n="freela.form.about">Conte um pouco do projeto *</label>
+            <textarea
+              id="q-desc"
+              name="descricao"
+              rows="5"
+              required
+              placeholder="O que o site precisa fazer? Tem algum site que você gosta como referência?"
+              data-i18n-attr="placeholder:freela.form.aboutEx"
+            ></textarea>
+          </div>
+          <details class="field">
+            <summary data-i18n="freela.form.more">Mais opções (opcional)</summary>
+            <div class="field">
+              <label for="q-ref" data-i18n="freela.form.ref">Como me conheceu?</label>
+              <input
+                id="q-ref"
+                name="origem"
+                placeholder="Indicação, Instagram, LinkedIn…"
+                data-i18n-attr="placeholder:freela.form.refEx"
+              />
+            </div>
+          </details>
+          <p class="hp" aria-hidden="true">
+            <label
+              ><span data-i18n="freela.form.trap">Não preencha:</span>
+              <input name="site" tabindex="-1" autocomplete="off"
+            /></label>
+          </p>
+          <input type="hidden" name="iniciado_em" value="" />
+          <div class="field">
+            <label
+              ><input type="checkbox" name="consentimento" required aria-describedby="q-error" />
+              <span data-i18n="freela.form.consent"
+                >Li e concordo com a <a href="privacidade.html">Política de Privacidade</a> *</span
+              ></label
+            >
+          </div>
+          <p class="form-error" id="q-error" role="alert" hidden data-i18n="freela.form.error">
+            Preencha os campos marcados com *.
+          </p>
+          <p class="cta">
+            <button class="btn primary" type="submit" data-i18n="freela.form.send">Enviar pedido</button>
+            <button class="btn" type="button" id="q-email" data-i18n="freela.form.email">Enviar por e-mail</button>
+          </p>
+          <p class="note" data-i18n="freela.form.note">Seus dados só servem para eu responder ao pedido.</p>
+        </form>
+        <div class="quote-done" id="q-done" tabindex="-1" role="status" hidden>
+          <h3 data-i18n="freela.done.title">Pedido recebido ☕</h3>
+          <p data-i18n="freela.done.text">
+            Obrigado! Vou ler com calma e te chamo pelo contato que você deixou o quanto antes.
+          </p>
+          <p>
+            <a class="btn" data-i18n="freela.done.whatsapp">Quer adiantar? Me chame no WhatsApp</a>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <nav class="mobile-contact" aria-label="Contato rápido" data-i18n-attr="aria-label:freela.quickContact" hidden>
+      <a
+        class="btn primary"
+        href="https://wa.me/5595991522429?text=Oi%2C%20Luan%21%20Vim%20pelo%20seu%20site%20e%20quero%20conversar%20sobre%20um%20projeto%20para%20o%20meu%20neg%C3%B3cio."
+        data-i18n-attr="href:freela.whats.href"
+        ><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+          <path
+            fill="currentColor"
+            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"
+          /></svg
+        ><span data-i18n="freela.whats.cta">Falar no WhatsApp</span></a
+      ><a class="btn" href="#orcamento" data-i18n="freela.quoteCta">Pedir orçamento</a>
+    </nav>
+    <footer class="wrap foot">
+      <ul class="foot-contact">
+        <li>
+          <a
+            href="https://wa.me/5595991522429?text=Oi%2C%20Luan%21%20Vim%20pelo%20seu%20site%20e%20quero%20conversar%20sobre%20um%20projeto%20para%20o%20meu%20neg%C3%B3cio."
+            data-i18n-attr="href:freela.whats.href"
+            >WhatsApp (95) 99152-2429</a
+          >
+        </li>
+        <li><a href="mailto:luancandidato07@gmail.com">luancandidato07@gmail.com</a></li>
+        <li><a href="curriculo.html?lang=pt" data-i18n="freela.foot.resume">Currículo</a></li>
+        <li><a href="ajuda.html" data-i18n="work.navClients">Área do cliente</a></li>
+        <li><a href="https://www.linkedin.com/in/luan-victor-97b775368">LinkedIn</a></li>
+        <li><a href="privacidade.html" data-i18n="footer.privacy">Política de Privacidade</a></li>
+      </ul>
+      <p>Luan Victor Vanderlei de Menezes</p>
+    </footer>
+    <script type="module" src="js/freelance.js"></script>
+    <script type="module" src="js/mobile-contact.js"></script>
+  </body>
+</html>

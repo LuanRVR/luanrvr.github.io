@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://luanrvr.github.io/sitemap.xml

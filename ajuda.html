@@ -1,0 +1,476 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-z9YMzjdXZD0pxjsyGMSCKyhQun0yIPV4mvSJ+y0wVmw=' 'sha256-i0g/YmJXauXeBgc4wWsRCkPaXL4iWlDQSHSq24zjesI=' 'sha256-Bovopmym0PLygGMm6G4EITXGRn5ftz2gQeKfvd7x6cY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; connect-src 'self' https://curriculo.lunveddjdlsj.workers.dev; font-src 'self'; base-uri 'self'; form-action 'self' https://curriculo.lunveddjdlsj.workers.dev" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Área do cliente · Luan Menezes</title>
+    <meta name="description" content="Atalhos e vídeos para clientes." />
+
+    <link rel="canonical" href="https://luanrvr.github.io/ajuda" />
+    <meta property="og:title" content="Área do cliente · Luan Menezes" />
+    <meta property="og:description" content="Vídeos e atalhos para clientes." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://luanrvr.github.io/ajuda" />
+    <meta property="og:image" content="https://luanrvr.github.io/img/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Área do cliente · Luan Menezes" />
+    <meta name="twitter:description" content="Vídeos e atalhos para clientes." />
+    <meta name="twitter:image" content="https://luanrvr.github.io/img/og.png" />
+    <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="js/theme-early.js"></script>
+  </head>
+  <body class="freela">
+    <a class="skip" href="#main">Pular para o conteúdo</a>
+    <header class="top">
+      <nav class="wrap nav" aria-label="Principal">
+        <a class="logo" href="index.html?lang=pt" aria-label="Luan Menezes"
+          ><svg class="mark" viewBox="3 6 59 52" width="50" height="44" aria-hidden="true">
+            <use href="img/marca-l.svg#m" /></svg
+          >luan</a
+        >
+        <div class="links">
+          <a href="freelance.html">Voltar aos serviços</a
+          ><button class="theme" type="button" aria-label="Alternar tema" title="Alternar tema" id="theme">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+              <path fill="currentColor" d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z" />
+            </svg>
+          </button>
+        </div>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="wrap help-intro">
+        <p class="eyebrow mono">para clientes</p>
+        <h1>Área do cliente</h1>
+        <p class="section-lead">Tudo para acompanhar seu projeto e cuidar da sua loja no seu tempo.</p>
+        <div class="help-shortcuts">
+          <a class="card" href="briefing.html"
+            ><strong>Enviar o briefing</strong><span>Conte os detalhes do seu projeto →</span></a
+          ><a class="card" href="#videos"><strong>Vídeos passo a passo</strong><span>Aprenda no seu ritmo →</span></a
+          ><a class="card" href="https://wa.me/5595991522429?text=Oi%20Luan%2C%20sou%20cliente%20e%20travei%20em%3A%20"
+            ><strong>Travou em algo? Fale comigo</strong><span>Conversar pelo WhatsApp →</span></a
+          >
+        </div>
+      </section>
+      <section class="wrap" id="videos">
+        <h2>Vídeos passo a passo</h2>
+        <p class="section-lead">
+          Vídeos curtos, com narração e legendas, para fazer cada etapa no seu tempo. Os exemplos usam lojas de
+          demonstração, com dados fictícios.
+        </p>
+        <nav aria-label="Índice dos vídeos">
+          <strong>Índice</strong>
+          <ul class="help-index">
+            <li><a href="#contas">1. Contas da loja</a></li>
+            <li><a href="#painel">2. Sua conta e o painel</a></li>
+            <li><a href="#clientes">3. Para os seus clientes</a></li>
+          </ul>
+        </nav>
+        <!-- Para adicionar um vídeo, copie uma figure e atualize o id, mídia, legenda, descrição, duração e transcrição. Publique um grupo no índice somente quando houver vídeos. Ordem: Contas da loja (Supabase e projeto, convite ao desenvolvedor, Gmail e senha de app, login com Google, domínio); Sua conta e o painel (conta de dono, peças e fotos, reservas, fechar dias, aluguel presencial); Para os seus clientes (como reservar, Pix, contrato). -->
+        <section id="contas" class="help-group">
+          <h3>1. Contas da loja</h3>
+          <div class="video-grid">
+            <figure class="video-card" id="video-dominio">
+              <video
+                controls
+                preload="none"
+                playsinline
+                poster="videos/parte-1.webp"
+                aria-label="Ligar o endereço ao site: você troca os 2 servidores DNS no registro.br"
+                aria-describedby="parte-1-desc"
+              >
+                <source src="videos/parte-1.mp4" type="video/mp4" />
+                <track kind="captions" src="videos/parte-1.vtt" srclang="pt-BR" label="Português" />
+              </video>
+              <figcaption>
+                <span class="video-step mono">Etapa 1</span>
+                <b
+                  ><a href="#video-dominio"
+                    >Ligar o endereço ao site: você troca os 2 servidores DNS no registro.br</a
+                  ></b
+                ><span id="parte-1-desc"
+                  >Eu te mando os dois endereços pelo WhatsApp e você cola no registro.br, seguindo o vídeo. Você entra
+                  com a sua própria conta: a senha é só sua, não me mande.</span
+                ><span>Duração: 0min 42s</span>
+                <details>
+                  <summary>Ler a transcrição</summary>
+                  <p>
+                    Para o endereço da sua loja abrir o site, você vai trocar dois endereços no registro.br. Eu te mando
+                    esses dois endereços pelo WhatsApp. Entre no registro.br com o seu login e a sua senha. Essa senha é
+                    só sua, não precisa me mandar. Toque no seu domínio, depois em DNS e em Alterar servidores DNS.
+                    Apague os servidores que estiverem lá e cole os dois endereços que eu te mandei, um em cada campo.
+                    Toque em Salvar. Pode levar algumas horas para funcionar, é normal. Depois me avise que eu confiro.
+                  </p>
+                </details>
+                <p>
+                  <button
+                    class="btn copy-video"
+                    type="button"
+                    aria-label="Copiar link deste vídeo: Ligar o endereço ao site: você troca os 2 servidores DNS no registro.br"
+                    data-video="video-dominio"
+                  >
+                    Copiar link deste vídeo
+                  </button>
+                </p>
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+        <section id="painel" class="help-group">
+          <h3>2. Sua conta e o painel</h3>
+          <div class="video-grid">
+            <figure class="video-card" id="video-conta-de-dono">
+              <video
+                controls
+                preload="none"
+                playsinline
+                poster="videos/parte-2.webp"
+                aria-label="Criar sua conta de dono(a) da loja"
+                aria-describedby="parte-2-desc"
+              >
+                <source src="videos/parte-2.mp4" type="video/mp4" />
+                <track kind="captions" src="videos/parte-2.vtt" srclang="pt-BR" label="Português" />
+              </video>
+              <figcaption>
+                <span class="video-step mono">Etapa 2</span>
+                <b><a href="#video-conta-de-dono">Criar sua conta de dono(a) da loja</a></b
+                ><span id="parte-2-desc"
+                  >Passo a passo para criar a conta que dá acesso ao painel: peças, reservas e dias fechados.</span
+                ><span>Duração: 0min 56s</span>
+
+                <details>
+                  <summary>Ler a transcrição</summary>
+                  <p>
+                    Essa é a conta que você vai usar para cadastrar peças, ver reservas e fechar dias. Primeiro, abra o
+                    site da sua loja. Lá em cima, toque no bonequinho. Toque em criar conta. Preencha seu nome completo,
+                    seu CPF e o e-mail da loja. Coloque o CEP e o número da loja, e crie uma senha com pelo menos oito
+                    letras ou números. Repita a senha embaixo e toque em criar conta. Agora abra o Gmail da loja. Vai
+                    chegar um e-mail para confirmar a conta: toque no botão dele. Se não chegar, olhe as pastas Spam ou
+                    Promoções. Depois é só me avisar: criei a conta. Aí eu libero o painel para você. Essa senha é só
+                    sua, não precisa me mandar.
+                  </p>
+                </details>
+                <p>
+                  <button
+                    class="btn copy-video"
+                    type="button"
+                    aria-label="Copiar link deste vídeo: Criar sua conta de dono(a) da loja"
+                    data-video="video-conta-de-dono"
+                  >
+                    Copiar link deste vídeo
+                  </button>
+                </p>
+              </figcaption>
+            </figure>
+            <figure class="video-card" id="video-p1">
+              <video
+                controls
+                preload="none"
+                playsinline
+                poster="videos/p1.webp"
+                aria-label="Cadastrar uma peça com fotos e valor"
+                aria-describedby="p1-desc"
+              >
+                <source src="videos/p1.mp4" type="video/mp4" />
+                <track kind="captions" src="videos/p1.vtt" srclang="pt-BR" label="Português" />
+              </video>
+              <figcaption>
+                <span class="video-step mono">Etapa 3</span
+                ><b><a href="#video-p1">Cadastrar uma peça com fotos e valor</a></b
+                ><span id="p1-desc">Cadastre uma peça e adicione fotos pelo painel.</span><span>Duração: 0min 20s</span>
+                <details>
+                  <summary>Ler a transcrição</summary>
+                  <p>
+                    No painel da sua loja, abra Peças e toque em Nova peça. Escolha a coleção, informe o número e o
+                    valor do aluguel. Depois, toque em cadastrar e adicionar fotos. Na seção Fotos, selecione a imagem
+                    da peça no seu aparelho.
+                  </p>
+                </details>
+                <p>
+                  <button
+                    class="btn copy-video"
+                    type="button"
+                    aria-label="Copiar link deste vídeo: Cadastrar uma peça com fotos e valor"
+                    data-video="video-p1"
+                  >
+                    Copiar link deste vídeo
+                  </button>
+                </p>
+              </figcaption>
+            </figure>
+            <figure class="video-card" id="video-p2">
+              <video
+                controls
+                preload="none"
+                playsinline
+                poster="videos/p2.webp"
+                aria-label="Ver as reservas e confirmar o pagamento Pix"
+                aria-describedby="p2-desc"
+              >
+                <source src="videos/p2.mp4" type="video/mp4" />
+                <track kind="captions" src="videos/p2.vtt" srclang="pt-BR" label="Português" />
+              </video>
+              <figcaption>
+                <span class="video-step mono">Etapa 4</span
+                ><b><a href="#video-p2">Ver as reservas e confirmar o pagamento Pix</a></b
+                ><span id="p2-desc">Abra uma reserva e confirme o Pix após conferir o extrato.</span
+                ><span>Duração: 0min 24s</span>
+                <details>
+                  <summary>Ler a transcrição</summary>
+                  <p>
+                    No painel da sua loja, toque em Reservas e abra a reserva que aguarda pagamento. Depois de conferir
+                    o Pix no extrato, toque em Pagamento recebido. Confira os dados e confirme o pagamento recebido.
+                    resultado simulado, sem narração.
+                  </p>
+                </details>
+                <p>
+                  <button
+                    class="btn copy-video"
+                    type="button"
+                    aria-label="Copiar link deste vídeo: Ver as reservas e confirmar o pagamento Pix"
+                    data-video="video-p2"
+                  >
+                    Copiar link deste vídeo
+                  </button>
+                </p>
+              </figcaption>
+            </figure>
+            <figure class="video-card" id="video-p3">
+              <video
+                controls
+                preload="none"
+                playsinline
+                poster="videos/p3.webp"
+                aria-label="Marcar retirada e devolução"
+                aria-describedby="p3-desc"
+              >
+                <source src="videos/p3.mp4" type="video/mp4" />
+                <track kind="captions" src="videos/p3.vtt" srclang="pt-BR" label="Português" />
+              </video>
+              <figcaption>
+                <span class="video-step mono">Etapa 5</span><b><a href="#video-p3">Marcar retirada e devolução</a></b
+                ><span id="p3-desc">Registre no painel quando a peça sair e quando voltar.</span
+                ><span>Duração: 0min 25s</span>
+                <details>
+                  <summary>Ler a transcrição</summary>
+                  <p>
+                    No painel, abra a reserva paga e toque em Entregue quando a cliente retirar a peça. Confirme a
+                    retirada. Quando a peça voltar, abra a reserva novamente. Toque em Recebida de volta e confirme a
+                    devolução. resultado simulado, sem narração.
+                  </p>
+                </details>
+                <p>
+                  <button
+                    class="btn copy-video"
+                    type="button"
+                    aria-label="Copiar link deste vídeo: Marcar retirada e devolução"
+                    data-video="video-p3"
+                  >
+                    Copiar link deste vídeo
+                  </button>
+                </p>
+              </figcaption>
+            </figure>
+            <figure class="video-card" id="video-p4">
+              <video
+                controls
+                preload="none"
+                playsinline
+                poster="videos/p4.webp"
+                aria-label="Fechar dias sem atendimento"
+                aria-describedby="p4-desc"
+              >
+                <source src="videos/p4.mp4" type="video/mp4" />
+                <track kind="captions" src="videos/p4.vtt" srclang="pt-BR" label="Português" />
+              </video>
+              <figcaption>
+                <span class="video-step mono">Etapa 6</span><b><a href="#video-p4">Fechar dias sem atendimento</a></b
+                ><span id="p4-desc">Escolha os dias sem atendimento e confira as reservas afetadas.</span
+                ><span>Duração: 0min 18s</span>
+                <details>
+                  <summary>Ler a transcrição</summary>
+                  <p>
+                    No painel da sua loja, abra Mais e escolha Dias sem atendimento. Selecione o primeiro e o último
+                    dia, e escreva uma mensagem para as clientes se quiser. Toque em Salvar dias e confira as reservas
+                    já feitas que possam ser afetadas.
+                  </p>
+                </details>
+                <p>
+                  <button
+                    class="btn copy-video"
+                    type="button"
+                    aria-label="Copiar link deste vídeo: Fechar dias sem atendimento"
+                    data-video="video-p4"
+                  >
+                    Copiar link deste vídeo
+                  </button>
+                </p>
+              </figcaption>
+            </figure>
+            <figure class="video-card" id="video-p5">
+              <video
+                controls
+                preload="none"
+                playsinline
+                poster="videos/p5.webp"
+                aria-label="Aluguel presencial com o caixa"
+                aria-describedby="p5-desc"
+              >
+                <source src="videos/p5.mp4" type="video/mp4" />
+                <track kind="captions" src="videos/p5.vtt" srclang="pt-BR" label="Português" />
+              </video>
+              <figcaption>
+                <span class="video-step mono">Etapa 7</span><b><a href="#video-p5">Aluguel presencial com o caixa</a></b
+                ><span id="p5-desc">Registre o aluguel feito na loja e o pagamento recebido.</span
+                ><span>Duração: 0min 21s</span>
+                <details>
+                  <summary>Ler a transcrição</summary>
+                  <p>
+                    No painel, abra Peças e selecione a peça alugada na loja. Em Datas ocupadas e bloqueios, escolha
+                    Aluguel presencial e preencha os dados. Informe o valor recebido e a forma de pagamento. Depois
+                    toque em Lançar aluguel.
+                  </p>
+                </details>
+                <p>
+                  <button
+                    class="btn copy-video"
+                    type="button"
+                    aria-label="Copiar link deste vídeo: Aluguel presencial com o caixa"
+                    data-video="video-p5"
+                  >
+                    Copiar link deste vídeo
+                  </button>
+                </p>
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+        <section id="clientes" class="help-group">
+          <h3>3. Para os seus clientes</h3>
+          <div class="video-grid">
+            <figure class="video-card" id="video-c1">
+              <video
+                controls
+                preload="none"
+                playsinline
+                poster="videos/c1.webp"
+                aria-label="Como reservar: data, peça e reserva"
+                aria-describedby="c1-desc"
+              >
+                <source src="videos/c1.mp4" type="video/mp4" />
+                <track kind="captions" src="videos/c1.vtt" srclang="pt-BR" label="Português" />
+              </video>
+              <figcaption>
+                <span class="video-step mono">Etapa 8</span
+                ><b><a href="#video-c1">Como reservar: data, peça e reserva</a></b
+                ><span id="c1-desc">Escolha a data e a peça e confira sua reserva.</span><span>Duração: 0min 17s</span>
+                <details>
+                  <summary>Ler a transcrição</summary>
+                  <p>
+                    No site da loja, escolha a data do evento e abra a peça desejada. Toque em Reservar para colocar a
+                    peça na sua seleção. Confira a reserva, leia e aceite o contrato, e continue para o pagamento.
+                  </p>
+                </details>
+                <p>
+                  <button
+                    class="btn copy-video"
+                    type="button"
+                    aria-label="Copiar link deste vídeo: Como reservar: data, peça e reserva"
+                    data-video="video-c1"
+                  >
+                    Copiar link deste vídeo
+                  </button>
+                </p>
+              </figcaption>
+            </figure>
+            <figure class="video-card" id="video-c2">
+              <video
+                controls
+                preload="none"
+                playsinline
+                poster="videos/c2.webp"
+                aria-label="Pagar com Pix"
+                aria-describedby="c2-desc"
+              >
+                <source src="videos/c2.mp4" type="video/mp4" />
+                <track kind="captions" src="videos/c2.vtt" srclang="pt-BR" label="Português" />
+              </video>
+              <figcaption>
+                <span class="video-step mono">Etapa 9</span><b><a href="#video-c2">Pagar com Pix</a></b
+                ><span id="c2-desc">Use o QR Code ou o código Pix e siga as instruções da loja.</span
+                ><span>Duração: 0min 17s</span>
+                <details>
+                  <summary>Ler a transcrição</summary>
+                  <p>
+                    Na tela de pagamento, confira o valor da reserva. Use o QR Code ou copie o código Pix para pagar no
+                    aplicativo do seu banco. Depois de pagar, siga as instruções da loja para enviar o comprovante.
+                  </p>
+                </details>
+                <p>
+                  <button
+                    class="btn copy-video"
+                    type="button"
+                    aria-label="Copiar link deste vídeo: Pagar com Pix"
+                    data-video="video-c2"
+                  >
+                    Copiar link deste vídeo
+                  </button>
+                </p>
+              </figcaption>
+            </figure>
+            <figure class="video-card" id="video-c3">
+              <video
+                controls
+                preload="none"
+                playsinline
+                poster="videos/c3.webp"
+                aria-label="O contrato em PDF"
+                aria-describedby="c3-desc"
+              >
+                <source src="videos/c3.mp4" type="video/mp4" />
+                <track kind="captions" src="videos/c3.vtt" srclang="pt-BR" label="Português" />
+              </video>
+              <figcaption>
+                <span class="video-step mono">Etapa 10</span><b><a href="#video-c3">O contrato em PDF</a></b
+                ><span id="c3-desc">Abra e guarde o contrato depois da confirmação do pagamento.</span
+                ><span>Duração: 0min 17s</span>
+                <details>
+                  <summary>Ler a transcrição</summary>
+                  <p>
+                    Depois que o pagamento for confirmado, abra Minha conta e procure sua reserva. Abra o contrato em
+                    PDF para conferir os dados e as condições. Você pode guardar o arquivo no seu aparelho para
+                    consultar depois.
+                  </p>
+                </details>
+                <p>
+                  <button
+                    class="btn copy-video"
+                    type="button"
+                    aria-label="Copiar link deste vídeo: O contrato em PDF"
+                    data-video="video-c3"
+                  >
+                    Copiar link deste vídeo
+                  </button>
+                </p>
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+        <p id="copy-status" role="status" aria-live="polite"></p>
+      </section>
+      <section class="wrap">
+        <h2>Ainda não é cliente?</h2>
+        <p><a class="btn" href="freelance.html#orcamento">Pedir orçamento →</a></p>
+      </section>
+    </main>
+    <footer class="wrap foot">
+      <p>Luan Victor Vanderlei de Menezes · <a href="freelance.html">serviços</a></p>
+      <p><a href="privacidade.html">Política de Privacidade</a></p>
+    </footer>
+    <script type="module" src="js/ajuda.js"></script>
+  </body>
+</html>

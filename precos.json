@@ -1,0 +1,31 @@
+{
+  "criacao": 1500,
+  "essencial": {
+    "mensal": 100,
+    "anual": 1100
+  },
+  "completo": {
+    "mensal": 150,
+    "anual": 1650
+  },
+  "minimoMeses": 6,
+  "dominio": 40,
+  "vencimentoDia": 10,
+  "adicionais": [
+    {
+      "id": "idioma",
+      "nome": "Idioma extra",
+      "preco": null
+    },
+    {
+      "id": "integracao",
+      "nome": "Integração com outro sistema",
+      "preco": null
+    },
+    {
+      "id": "catalogo",
+      "nome": "Catálogo acima de 200 peças",
+      "preco": null
+    }
+  ]
+}
