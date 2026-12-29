@@ -2,7 +2,7 @@ import { initTheme } from './theme.js';
 import { initMotion } from './motion.js';
 import { API_URL } from './api.js';
 import { criarEnvio } from './envio.js';
-import { getLang, initI18n, onLangChange, t } from './i18n/index.js';
+import { getLang, initI18n, t } from './i18n/index.js';
 import { preencherPrecos } from './precos.js';
 
 const WHATSAPP = '5595991522429';
@@ -117,17 +117,14 @@ async function initPrices() {
   try {
     const response = await fetch('/precos.json');
     if (!response.ok) return;
-    const precos = await response.json();
-    const fill = () => preencherPrecos(document, precos, getLang());
-    onLangChange(fill);
-    fill();
+    preencherPrecos(document, await response.json(), getLang());
   } catch {
     /* offline: the values written in the page stay */
   }
 }
 
 initTheme();
-initI18n({ source: 'pt', title: 'freela.metaTitle', description: 'freela.metaDescription' });
+initI18n();
 initMotion();
 initQuoteForm();
 initPrices();

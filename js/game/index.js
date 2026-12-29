@@ -1,4 +1,4 @@
-import { t, onLangChange } from '../i18n/index.js';
+import { t } from '../i18n/index.js';
 import { DIRS, OPPOSITE, isWall, parseMaze } from './maze.js';
 import { render } from './render.js';
 import { PASSWORD, UNLOCK_SCORE } from '../secrets.js';
@@ -235,11 +235,6 @@ class Game {
     this.ui.start.hidden = false;
   }
 
-  /** Re-translate the visible game texts when the page language changes. */
-  relabel() {
-    if (this.overKey) this.banner = t(this.overKey, { n: this.score });
-  }
-
   frame = (now) => {
     const dt = Math.min((now - this.last) / 1000, MAX_FRAME_S);
     this.last = now;
@@ -316,7 +311,6 @@ export function initGame() {
   };
   const game = new Game(canvas, ui);
   ui.start.addEventListener('click', () => game.start());
-  onLangChange(() => game.relabel());
   bindControls(game, canvas);
   game.run();
 }

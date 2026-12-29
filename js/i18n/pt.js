@@ -22,7 +22,6 @@ export const pt = {
   'a11y.skip': 'Pular para o conteúdo',
   'a11y.theme': 'Alternar modo escuro',
   'a11y.lang': 'Idioma: português. Mudar para inglês',
-  'a11y.langDone': 'Página agora em português',
   'shots.allogare': 'Página inicial da Allogare com catálogo de aluguel de clutches e semijoias',
   'shots.reclutch': 'Página inicial da Reclutch com identidade visual em tons de café',
   'shots.switch': 'Página inicial da Switch Clutch',
@@ -36,10 +35,10 @@ export const pt = {
   'nav.skills': 'Habilidades',
   'nav.freelance': 'Contrate',
   'contact.resumeOther': 'Resume in English (PDF)',
-  'contact.resumeOtherHref': 'Luan_Menezes_Resume_EN.pdf',
+  'contact.resumeOtherHref': '/Luan_Menezes_Resume_EN.pdf',
   'choice.badge': 'disponível para vagas e projetos',
   'choice.photoAlt': 'Luan Menezes sorrindo, de óculos, terno escuro e gravata',
-  'contact.resumeHref': 'Luan_Menezes_Curriculo_PT.pdf',
+  'contact.resumeHref': '/Luan_Menezes_Curriculo_PT.pdf',
   'contact.freelance': 'Projetos freelance',
   'nav.play': 'Jogar',
 
@@ -89,7 +88,7 @@ export const pt = {
   'choice.handmade': 'código feito à mão, movido a café',
   'choice.welcome': 'Bem-vindo(a)!',
   'choice.kicker': 'Olá, sou Luan Menezes',
-  'choice.identity': 'Desenvolvedor full-stack · remoto para todo o Brasil · currículo e sites sob medida',
+  'choice.identity': 'Desenvolvedor full-stack · remoto para todo o Brasil · sites e sistemas sob medida',
   'choice.title': 'O que você procura?',
   'choice.lead': 'Escolha um caminho para encontrar o que precisa.',
   'choice.resumeTitle': 'Currículo',
@@ -101,11 +100,8 @@ export const pt = {
   'choice.businessDesc': 'Do site simples ao sistema sob medida, com painel para você administrar.',
   'choice.businessLink': 'Ver serviços →',
   'a11y.mainNav': 'Navegação principal',
-  'choice.metaTitle': 'Luan Menezes · Escolha um caminho',
-  'choice.metaDescription':
-    'Luan Menezes, desenvolvedor full-stack remoto (base em Boa Vista/RR). Conheça meu currículo ou meus sites e sistemas para negócios.',
   'choice.ogDescription':
-    'Luan Menezes, desenvolvedor full-stack remoto (base em Boa Vista/RR): currículo, projetos e serviços para negócios.',
+    'Luan Menezes, desenvolvedor full-stack remoto (base em Boa Vista/RR): projetos, sites e sistemas sob medida para negócios.',
   'projects.sorriso.tag': 'freelance · sistema interno',
   'projects.sorriso.desc':
     'Controle de orçamento para uma clínica odontológica: verba semestral de procedimentos com alertas em 25/50/75/90/100% e bloqueio automático em 100%, relatórios com filtros e gráficos, e perfis de administrador e funcionário. Dados de saúde tratados conforme a LGPD, sem nenhum dado real de paciente no código ou nos testes.',

@@ -5,13 +5,17 @@
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-z9YMzjdXZD0pxjsyGMSCKyhQun0yIPV4mvSJ+y0wVmw=' 'sha256-i0g/YmJXauXeBgc4wWsRCkPaXL4iWlDQSHSq24zjesI=' 'sha256-Bovopmym0PLygGMm6G4EITXGRn5ftz2gQeKfvd7x6cY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; connect-src 'self' https://curriculo.lunveddjdlsj.workers.dev; font-src 'self'; base-uri 'self'; form-action 'self' https://curriculo.lunveddjdlsj.workers.dev" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Luan Menezes · Sites, lojas e sistemas sob medida</title>
+    <title data-i18n="freela.metaTitle">Luan Menezes · Sites, lojas e sistemas sob medida</title>
     <meta
       name="description"
       content="Desenvolvo sites, lojas online e sistemas sob medida para pequenos negócios: do pedido ao site no ar, com painel para você administrar."
+      data-i18n-attr="content:freela.metaDescription"
     />
 
     <link rel="canonical" href="https://luanrvr.github.io/freelance" />
+    <link rel="alternate" hreflang="pt-BR" href="https://luanrvr.github.io/freelance" />
+    <link rel="alternate" hreflang="en" href="https://luanrvr.github.io/en/freelance" />
+    <link rel="alternate" hreflang="x-default" href="https://luanrvr.github.io/freelance" />
     <meta
       property="og:title"
       content="Luan Menezes · Sites e sistemas para negócios"
@@ -49,14 +53,13 @@
     <meta name="theme-color" content="#0b3d91" />
     <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />
-    <link rel="preload" href="fonts/fraunces-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="styles.css" />
-    <script src="js/theme-early.js"></script>
+    <link rel="preload" href="/fonts/fraunces-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/js/theme-early.js"></script>
   </head>
   <body class="freela">
     <a class="skip" href="#main" data-i18n="a11y.skip">Pular para o conteúdo</a>
-    <p class="sr-only" id="announcer" aria-live="polite"></p>
     <div class="loader" id="loader" role="status" aria-live="polite" hidden>
       <div class="loader-cup" aria-hidden="true">
         <span class="loader-fill"></span><span class="loader-handle"></span>
@@ -67,9 +70,9 @@
 
     <header class="top">
       <nav class="wrap nav" aria-label="Principal" data-i18n-attr="aria-label:a11y.mainNav">
-        <a class="logo" href="index.html?lang=pt" aria-label="Luan Menezes"
+        <a class="logo" href="/" aria-label="Luan Menezes"
           ><svg class="mark" viewBox="3 6 59 52" width="50" height="44" aria-hidden="true">
-            <use href="img/marca-l.svg#m" /></svg
+            <use href="/img/marca-l.svg#m" /></svg
           >luan</a
         >
         <div class="links">
@@ -79,7 +82,7 @@
 
           <!-- Espaço reservado para a futura área de Apps. -->
           <a href="#perguntas" data-i18n="work.navFaq">Perguntas</a>
-          <a href="ajuda.html" data-i18n="work.navClients">Área do cliente</a>
+          <a href="/ajuda" data-i18n="work.navClients">Área do cliente</a>
           <a class="nav-cta" href="#orcamento" data-i18n="freela.quoteCta">Pedir orçamento</a>
           <button class="lang" type="button" id="lang" aria-label="Idioma: português. Mudar para inglês">
             <span class="lang-opt" data-lang="pt" lang="pt-BR"
@@ -148,7 +151,7 @@
       <section class="wrap f-hero">
         <div class="f-hero-text">
           <div class="f-who">
-            <img src="luan.webp" width="56" height="56" alt="" />
+            <img src="/luan.webp" width="56" height="56" alt="" />
             <p>
               <b>Luan Menezes</b><span data-i18n="freela.eyebrow">freelance · atendo todo o Brasil, 100% online</span>
             </p>
@@ -182,8 +185,8 @@
         </div>
         <div class="f-hero-shots" aria-hidden="true">
           <img
-            src="img/site-allogare.webp"
-            srcset="img/site-allogare-720.webp 720w, img/site-allogare.webp 960w"
+            src="/img/site-allogare.webp"
+            srcset="/img/site-allogare-720.webp 720w, /img/site-allogare.webp 960w"
             sizes="(max-width: 760px) calc(100vw - 66px), 480px"
             width="960"
             height="600"
@@ -191,8 +194,8 @@
             decoding="async"
             alt=""
           /><img
-            src="img/site-reclutch.webp"
-            srcset="img/site-reclutch-720.webp 720w, img/site-reclutch.webp 960w"
+            src="/img/site-reclutch.webp"
+            srcset="/img/site-reclutch-720.webp 720w, /img/site-reclutch.webp 960w"
             sizes="(max-width: 760px) calc(100vw - 66px), 480px"
             width="960"
             height="600"
@@ -212,8 +215,8 @@
           <article class="card showcase-card">
             <div class="shot">
               <img
-                src="img/site-allogare.webp"
-                srcset="img/site-allogare-720.webp 720w, img/site-allogare.webp 960w"
+                src="/img/site-allogare.webp"
+                srcset="/img/site-allogare-720.webp 720w, /img/site-allogare.webp 960w"
                 sizes="(max-width: 760px) calc(100vw - 66px), 480px"
                 width="960"
                 height="600"
@@ -253,8 +256,8 @@
           <article class="card showcase-card">
             <div class="shot">
               <img
-                src="img/site-reclutch.webp"
-                srcset="img/site-reclutch-720.webp 720w, img/site-reclutch.webp 960w"
+                src="/img/site-reclutch.webp"
+                srcset="/img/site-reclutch-720.webp 720w, /img/site-reclutch.webp 960w"
                 sizes="(max-width: 760px) calc(100vw - 66px), 480px"
                 width="960"
                 height="600"
@@ -293,8 +296,8 @@
           <article class="card showcase-card">
             <div class="shot">
               <img
-                src="img/site-switch.webp"
-                srcset="img/site-switch-720.webp 720w, img/site-switch.webp 960w"
+                src="/img/site-switch.webp"
+                srcset="/img/site-switch-720.webp 720w, /img/site-switch.webp 960w"
                 sizes="(max-width: 760px) calc(100vw - 66px), 480px"
                 width="960"
                 height="600"
@@ -324,8 +327,8 @@
           <article class="card showcase-card">
             <div class="shot">
               <img
-                src="img/site-sorriso.webp"
-                srcset="img/site-sorriso-720.webp 720w, img/site-sorriso.webp 1280w"
+                src="/img/site-sorriso.webp"
+                srcset="/img/site-sorriso-720.webp 720w, /img/site-sorriso.webp 1280w"
                 sizes="(max-width: 760px) calc(100vw - 66px), 480px"
                 width="1280"
                 height="800"
@@ -490,7 +493,7 @@
           Sites e sistemas para outros negócios: orçamento conforme o projeto; me conte o que precisa.
         </p>
         <p class="cta">
-          <a class="btn primary only-pt" href="briefing.html">Simular valores no briefing</a
+          <a class="btn primary only-pt" href="/briefing">Simular valores no briefing</a
           ><a class="btn" href="#orcamento" data-i18n="freela.plan.tell">Contar sobre meu projeto</a>
         </p>
         <p class="note only-pt">O simulador fica na etapa “Plano e estimativa”, perto do fim do briefing.</p>
@@ -606,7 +609,7 @@
         <p class="section-lead" data-i18n="freela.form.lead">
           Responda em 2 minutos. Eu leio e te chamo para continuar a conversa.
         </p>
-        <p class="brief-link only-pt"><a href="briefing.html">Prefere detalhar? Briefing completo (~10 min)</a></p>
+        <p class="brief-link only-pt"><a href="/briefing">Prefere detalhar? Briefing completo (~10 min)</a></p>
         <div class="quote-fallback" id="q-fallback">
           <noscript><p>O formulário precisa do JavaScript, que está desligado neste navegador.</p></noscript>
           <p>Se o formulário não aparecer, fale comigo direto:</p>
@@ -762,7 +765,7 @@
             <label
               ><input type="checkbox" name="consentimento" required aria-describedby="q-error" />
               <span data-i18n="freela.form.consent"
-                >Li e concordo com a <a href="privacidade.html">Política de Privacidade</a> *</span
+                >Li e concordo com a <a href="/privacidade">Política de Privacidade</a> *</span
               ></label
             >
           </div>
@@ -810,14 +813,14 @@
           >
         </li>
         <li><a href="mailto:luancandidato07@gmail.com">luancandidato07@gmail.com</a></li>
-        <li><a href="curriculo.html?lang=pt" data-i18n="freela.foot.resume">Currículo</a></li>
-        <li><a href="ajuda.html" data-i18n="work.navClients">Área do cliente</a></li>
+        <li><a href="/curriculo" data-i18n="freela.foot.resume">Currículo</a></li>
+        <li><a href="/ajuda" data-i18n="work.navClients">Área do cliente</a></li>
         <li><a href="https://www.linkedin.com/in/luan-victor-97b775368">LinkedIn</a></li>
-        <li><a href="privacidade.html" data-i18n="footer.privacy">Política de Privacidade</a></li>
+        <li><a href="/privacidade" data-i18n="footer.privacy">Política de Privacidade</a></li>
       </ul>
       <p>Luan Victor Vanderlei de Menezes</p>
     </footer>
-    <script type="module" src="js/freelance.js"></script>
-    <script type="module" src="js/mobile-contact.js"></script>
+    <script type="module" src="/js/freelance.js"></script>
+    <script type="module" src="/js/mobile-contact.js"></script>
   </body>
 </html>

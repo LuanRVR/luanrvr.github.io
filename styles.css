@@ -627,7 +627,7 @@ h3 {
 }
 /* Room for the language switch: these are also reachable further down the page. */
 @media (max-width: 940px) {
-  .freela .links a[href='ajuda.html'] {
+  .freela .links a[href='/ajuda'] {
     display: none;
   }
 }

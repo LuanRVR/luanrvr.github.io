@@ -1,4 +1,4 @@
-import { onLangChange, t } from './i18n/index.js';
+import { t } from './i18n/index.js';
 
 export const QUOTE_COUNT = 8;
 const SWAP_MS = 680;
@@ -57,9 +57,4 @@ export function initQuote(now = new Date()) {
   });
 
   render();
-  onLangChange(() => {
-    settle();
-    live.textContent = '';
-    render();
-  });
 }

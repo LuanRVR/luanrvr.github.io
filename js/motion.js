@@ -1,4 +1,4 @@
-import { t, onLangChange } from './i18n/index.js';
+import { t } from './i18n/index.js';
 
 const COUNT_MS = 800;
 const TYPE_MS = 70;
@@ -56,15 +56,14 @@ function initCounters() {
   document.querySelectorAll('[data-count]').forEach((el) => observer.observe(el));
 }
 
-/** Typewriter that cycles through the stack; restarts with the new words on language change. */
+/** Typewriter that cycles through the stack. */
 function initRotator() {
   const el = document.getElementById('rot');
   if (!el) return;
-  let words = t('rotator.words');
+  const words = t('rotator.words');
   let word = 0;
   let chars = words[0].length;
   let deleting = true;
-  let timer = null;
 
   const tick = () => {
     if (deleting) {
@@ -78,24 +77,15 @@ function initRotator() {
       if (chars >= words[word].length) {
         deleting = true;
         el.textContent = words[word];
-        timer = setTimeout(tick, HOLD_MS);
+        setTimeout(tick, HOLD_MS);
         return;
       }
     }
     el.textContent = words[word].slice(0, chars) || '\u00a0';
-    timer = setTimeout(tick, deleting ? DELETE_MS : TYPE_MS);
+    setTimeout(tick, deleting ? DELETE_MS : TYPE_MS);
   };
 
-  onLangChange(() => {
-    clearTimeout(timer);
-    words = t('rotator.words');
-    word = 0;
-    chars = words[0].length;
-    deleting = true;
-    el.textContent = words[0];
-    timer = setTimeout(tick, HOLD_MS);
-  });
-  timer = setTimeout(tick, 2400);
+  setTimeout(tick, 2400);
 }
 
 function initCardSpotlight() {

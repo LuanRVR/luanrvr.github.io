@@ -16,9 +16,8 @@ export const en = {
   'meta.ogDescription':
     'Luan Menezes, remote full-stack developer (based in Boa Vista, Brazil): experience and projects.',
   'choice.ogDescription':
-    'Luan Menezes, remote full-stack developer (based in Boa Vista, Brazil): résumé, projects and services for businesses.',
+    'Luan Menezes, remote full-stack developer (based in Boa Vista, Brazil): projects, custom websites and systems for businesses.',
   'a11y.lang': 'Language: English. Switch to Portuguese',
-  'a11y.langDone': 'Page now in English',
   'play.again': 'Play again',
   'play.msgGo': 'Go! Collect the beans',
   'play.msgHit': 'Ouch, a bug! {n} left',
@@ -91,6 +90,7 @@ export const en = {
     "We do not use tracking cookies. Your browser stores locally your theme and language preferences, the game's high score and unlock, and the briefing draft. The draft is saved as you type, stays only on that device and is deleted when the briefing is sent; on the briefing page itself you can delete it earlier or choose not to save it. Everything else can be deleted in your browser settings.",
   'privacy.services': 'services',
   'privacy.metaTitle': 'Privacy Policy · Luan Menezes',
+  'privacy.ogDescription': 'Learn how the data sent through the forms is handled.',
   'privacy.metaDescription': 'How the data sent through the forms is handled.',
   'work.navShowcase': 'Showcase',
   'work.navPlans': 'Plans',
@@ -103,7 +103,7 @@ export const en = {
   'work.lead': "Stores and systems adapted to each project's needs.",
   'work.numbers':
     'Allogare: 47 rentals between October 17 and December 26, 2026, and more than 2,300 visits since October 21, 2026.',
-  'work.back': '<a href="freelance.html#vitrine">← Back to the showcase</a>',
+  'work.back': '<a href="/freelance#vitrine">← Back to the showcase</a>',
   'work.allogare.tag': 'Boa Vista, Brazil · clutch bag and jewelry rental',
   'work.allogare.b1': 'Customers pick the <b>event date</b> and see only the pieces available that day.',
   'work.allogare.b2': 'Booking with <b>Pix payment</b> and a <b>PDF contract</b> sent by email.',
@@ -140,6 +140,7 @@ export const en = {
   'work.resultsAlt': 'Dashboard Results screen, with revenue, visits and conversion',
   'work.footer': '© 2026 Luan Menezes · handmade, powered by coffee',
   'work.metaTitle': 'Projects · Luan Menezes',
+  'work.ogDescription': 'Online stores built by Luan Menezes and the details of each project.',
   'work.metaDescription': 'See the online stores built by Luan Menezes and the details of each project.',
 
   // freelance.html (freela.msg.*: the WhatsApp/email message)
@@ -323,7 +324,7 @@ export const en = {
   'freela.money.1': 'Up to R$ 1,500',
   'freela.money.2': 'R$ 1,500 to R$ 3,000',
   'freela.money.3': 'Over R$ 3,000',
-  'freela.form.consent': 'I have read and agree to the <a href="privacidade.html">Privacy Policy</a> *',
+  'freela.form.consent': 'I have read and agree to the <a href="/privacidade">Privacy Policy</a> *',
   'freela.form.trap': 'Do not fill in:',
   'freela.highlights': 'Highlights',
   'freela.quickContact': 'Quick contact',

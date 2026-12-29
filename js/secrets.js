@@ -1,4 +1,4 @@
-import { t, onLangChange } from './i18n/index.js';
+import { t } from './i18n/index.js';
 
 /**
  * Easter egg for the curious: my Instagram, findable only through DevTools (F12).
@@ -61,7 +61,6 @@ function unlockCommand(password) {
 export function initSecrets() {
   window.unlock = unlockCommand;
   greetConsole();
-  onLangChange(() => console.log(`%c${t('secret.console.hint', { score: UNLOCK_SCORE })}`, 'color:#5a5f6e'));
   try {
     if (localStorage.getItem(STORAGE_KEY) === '1') reveal();
   } catch {

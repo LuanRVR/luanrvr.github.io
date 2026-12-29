@@ -5,30 +5,41 @@
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-z9YMzjdXZD0pxjsyGMSCKyhQun0yIPV4mvSJ+y0wVmw=' 'sha256-i0g/YmJXauXeBgc4wWsRCkPaXL4iWlDQSHSq24zjesI=' 'sha256-Bovopmym0PLygGMm6G4EITXGRn5ftz2gQeKfvd7x6cY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; connect-src 'self' https://curriculo.lunveddjdlsj.workers.dev; font-src 'self'; base-uri 'self'; form-action 'self' https://curriculo.lunveddjdlsj.workers.dev" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Projetos · Luan Menezes</title>
+    <title data-i18n="work.metaTitle">Projetos · Luan Menezes</title>
     <meta
       name="description"
       content="Conheça as lojas online criadas por Luan Menezes e os detalhes de cada projeto."
+      data-i18n-attr="content:work.metaDescription"
     />
 
     <link rel="canonical" href="https://luanrvr.github.io/projetos" />
-    <meta property="og:title" content="Projetos · Luan Menezes" />
-    <meta property="og:description" content="Lojas online criadas por Luan Menezes e os detalhes de cada projeto." />
+    <link rel="alternate" hreflang="pt-BR" href="https://luanrvr.github.io/projetos" />
+    <link rel="alternate" hreflang="en" href="https://luanrvr.github.io/en/projetos" />
+    <link rel="alternate" hreflang="x-default" href="https://luanrvr.github.io/projetos" />
+    <meta property="og:title" content="Projetos · Luan Menezes" data-i18n-attr="content:work.metaTitle" />
+    <meta
+      property="og:description"
+      content="Lojas online criadas por Luan Menezes e os detalhes de cada projeto."
+      data-i18n-attr="content:work.ogDescription"
+    />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://luanrvr.github.io/projetos" />
     <meta property="og:image" content="https://luanrvr.github.io/img/og.png" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Projetos · Luan Menezes" />
-    <meta name="twitter:description" content="Lojas online criadas por Luan Menezes e os detalhes de cada projeto." />
+    <meta name="twitter:title" content="Projetos · Luan Menezes" data-i18n-attr="content:work.metaTitle" />
+    <meta
+      name="twitter:description"
+      content="Lojas online criadas por Luan Menezes e os detalhes de cada projeto."
+      data-i18n-attr="content:work.ogDescription"
+    />
     <meta name="twitter:image" content="https://luanrvr.github.io/img/og.png" />
     <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />
-    <link rel="stylesheet" href="styles.css" />
-    <script src="js/theme-early.js"></script>
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/js/theme-early.js"></script>
   </head>
   <body class="freela projects-page">
     <a class="skip" href="#main" data-i18n="a11y.skip">Pular para o conteúdo</a>
-    <p class="sr-only" id="announcer" aria-live="polite"></p>
     <div class="loader" id="loader" role="status" aria-live="polite" hidden>
       <div class="loader-cup" aria-hidden="true">
         <span class="loader-fill"></span><span class="loader-handle"></span>
@@ -37,18 +48,18 @@
     </div>
     <header class="top">
       <nav class="wrap nav" aria-label="Principal" data-i18n-attr="aria-label:a11y.mainNav">
-        <a class="logo" href="index.html?lang=pt" aria-label="Luan Menezes"
+        <a class="logo" href="/" aria-label="Luan Menezes"
           ><svg class="mark" viewBox="3 6 59 52" width="50" height="44" aria-hidden="true">
-            <use href="img/marca-l.svg#m" /></svg
+            <use href="/img/marca-l.svg#m" /></svg
           >luan</a
         >
         <div class="links">
-          <a href="freelance.html#vitrine" data-i18n="work.navShowcase">Vitrine</a
-          ><a href="freelance.html#planos" data-i18n="work.navPlans">Planos</a
-          ><a href="freelance.html#como" data-i18n="work.navHow">Como funciona</a
-          ><a href="freelance.html#perguntas" data-i18n="work.navFaq">Perguntas</a
-          ><a href="ajuda.html" data-i18n="work.navClients">Área do cliente</a
-          ><a class="nav-cta" href="freelance.html#orcamento" data-i18n="work.navQuote">Pedir orçamento</a
+          <a href="/freelance#vitrine" data-i18n="work.navShowcase">Vitrine</a
+          ><a href="/freelance#planos" data-i18n="work.navPlans">Planos</a
+          ><a href="/freelance#como" data-i18n="work.navHow">Como funciona</a
+          ><a href="/freelance#perguntas" data-i18n="work.navFaq">Perguntas</a
+          ><a href="/ajuda" data-i18n="work.navClients">Área do cliente</a
+          ><a class="nav-cta" href="/freelance#orcamento" data-i18n="work.navQuote">Pedir orçamento</a
           ><button class="lang" type="button" id="lang" aria-label="Idioma: português. Mudar para inglês">
             <span class="lang-opt" data-lang="pt" lang="pt-BR"
               ><svg class="flag flag-br" viewBox="0 0 28 20" width="28" height="20" aria-hidden="true">
@@ -117,13 +128,13 @@
         <p data-i18n="work.numbers">
           Allogare: 47 aluguéis entre 17/10 e 26/12/2026 e mais de 2.300 visitas desde 21/10/2026.
         </p>
-        <p data-i18n="work.back"><a href="freelance.html#vitrine">← Voltar à vitrine</a></p>
+        <p data-i18n="work.back"><a href="/freelance#vitrine">← Voltar à vitrine</a></p>
       </div>
       <div class="wrap project-list">
         <section class="case" id="allogare">
           <a class="shot" href="https://allogareclutches.com.br" target="_blank" rel="noopener">
             <img
-              src="img/site-allogare.webp"
+              src="/img/site-allogare.webp"
               width="960"
               height="600"
               loading="lazy"
@@ -154,7 +165,7 @@
         <section class="case" id="reclutch">
           <a class="shot" href="https://reclutch.com.br" target="_blank" rel="noopener">
             <img
-              src="img/site-reclutch.webp"
+              src="/img/site-reclutch.webp"
               width="960"
               height="600"
               loading="lazy"
@@ -186,7 +197,7 @@
         <section class="case" id="switch">
           <a class="shot" href="https://switchclutch.lunveddjdlsj.workers.dev" target="_blank" rel="noopener">
             <img
-              src="img/site-switch.webp"
+              src="/img/site-switch.webp"
               width="960"
               height="600"
               loading="lazy"
@@ -221,7 +232,7 @@
         <section class="case" id="sorriso">
           <div class="shot">
             <img
-              src="img/sorriso-dashboard.webp"
+              src="/img/sorriso-dashboard.webp"
               width="1280"
               height="800"
               loading="lazy"
@@ -253,7 +264,7 @@
         <div class="panel-grid">
           <figure class="panel-shot">
             <img
-              src="img/painel-hoje.webp"
+              src="/img/painel-hoje.webp"
               width="960"
               height="633"
               loading="lazy"
@@ -267,7 +278,7 @@
           </figure>
           <figure class="panel-shot">
             <img
-              src="img/painel-resultados.webp"
+              src="/img/painel-resultados.webp"
               width="960"
               height="703"
               loading="lazy"
@@ -289,8 +300,8 @@
     </main>
     <footer class="wrap foot">
       <p data-i18n="work.footer">© 2026 Luan Menezes · feito à mão, movido a café</p>
-      <p><a href="privacidade.html" data-i18n="footer.privacy">Política de Privacidade</a></p>
+      <p><a href="/privacidade" data-i18n="footer.privacy">Política de Privacidade</a></p>
     </footer>
-    <script type="module" src="js/projetos.js"></script>
+    <script type="module" src="/js/projetos.js"></script>
   </body>
 </html>
