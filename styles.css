@@ -352,18 +352,22 @@ h1 {
     border-color 0.2s,
     background 0.2s;
 }
-.btn:hover {
-  transform: translateY(-2px);
-  border-color: var(--accent);
+@media (hover: hover) {
+  .btn:hover {
+    transform: translateY(-2px);
+    border-color: var(--accent);
+  }
 }
 .btn.primary {
   background: var(--accent);
   border-color: var(--accent);
   color: var(--accent-ink);
 }
-.btn.primary:hover {
-  background: var(--accent-strong);
-  box-shadow: 0 10px 24px -12px var(--blue-60);
+@media (hover: hover) {
+  .btn.primary:hover {
+    background: var(--accent-strong);
+    box-shadow: 0 10px 24px -12px var(--blue-60);
+  }
 }
 
 .portrait {
@@ -678,12 +682,14 @@ h3 {
 .go span {
   transition: transform 0.2s;
 }
-.go:hover {
-  background: var(--accent-strong);
-  transform: translateY(-1px);
-}
-.go:hover span {
-  transform: translate(2px, -2px);
+@media (hover: hover) {
+  .go:hover {
+    background: var(--accent-strong);
+    transform: translateY(-1px);
+  }
+  .go:hover span {
+    transform: translate(2px, -2px);
+  }
 }
 
 .timeline {
@@ -798,8 +804,10 @@ h3 {
   top: 64%;
   transform: translate(-50%, -50%);
 }
-.game-start:hover {
-  transform: translate(-50%, calc(-50% - 2px));
+@media (hover: hover) {
+  .game-start:hover {
+    transform: translate(-50%, calc(-50% - 2px));
+  }
 }
 .pad {
   display: none;
@@ -1369,26 +1377,6 @@ h3 {
 .quote textarea:focus {
   outline: 2px solid var(--accent);
   outline-offset: 1px;
-}
-.draft-box {
-  grid-column: 1 / -1;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 10px 20px;
-  border-bottom: 1px solid var(--line);
-  padding-bottom: 16px;
-}
-.draft-box p {
-  flex-basis: 100%;
-  margin: 0;
-}
-.draft-box .note:empty {
-  display: none;
-}
-.quote .draft-box label {
-  font-weight: 400;
-  margin: 0;
 }
 .options {
   display: flex;
@@ -2448,4 +2436,411 @@ h2 .num,
 }
 .investment-summary p {
   margin: 8px 0 0;
+}
+
+/* ---------- Briefing ----------
+   No card: the open step is the page. Spaces: 8 inside a field, 16 between fields, 24 between blocks, 40 between groups. */
+.brief {
+  --field-line: color-mix(in srgb, var(--coffee) 70%, var(--bg));
+  padding-top: 24px;
+  padding-bottom: 40px;
+}
+.brief-head {
+  margin-bottom: 24px;
+}
+.brief-head h1 {
+  font-size: 20px;
+  line-height: 1.2;
+  margin: 0;
+}
+#b-intro {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.5;
+}
+.brief-meter {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+}
+.brief-meter p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 15px;
+}
+.brief-cup {
+  width: 32px;
+  height: 28px;
+  fill: none;
+  stroke: var(--mark);
+  stroke-width: 4;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+/* The cup fills up as the steps go by. */
+.brief-coffee {
+  fill: var(--coffee-light);
+  stroke: none;
+  transform-box: fill-box;
+  transform-origin: bottom;
+  transform: scaleY(var(--done, 0));
+  transition: transform 0.4s ease-out;
+}
+#step-bar {
+  grid-column: 1 / -1;
+  appearance: none;
+  display: block;
+  width: 100%;
+  height: 8px;
+  border: 0;
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--line);
+  color: var(--coffee);
+}
+#step-bar::-webkit-progress-bar {
+  background: var(--line);
+}
+#step-bar::-webkit-progress-value {
+  background: var(--coffee);
+  border-radius: 999px;
+  transition: inline-size 0.4s ease-out;
+}
+#step-bar::-moz-progress-bar {
+  background: var(--coffee);
+  border-radius: 999px;
+}
+
+.brief-form fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.brief-step {
+  animation: step-in 0.24s ease-out;
+}
+@keyframes step-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+.brief-step legend {
+  padding: 0;
+}
+.brief-step h2 {
+  display: block;
+  margin: 0 0 24px;
+  font-size: clamp(32px, 4vw, 40px);
+  line-height: 1.1;
+}
+.brief-step h2::after {
+  display: none;
+}
+.brief-step h3 {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-size: 20px;
+  line-height: 1.2;
+}
+.brief-hint {
+  margin: -16px 0 24px;
+  color: var(--muted);
+  font-size: 15px;
+}
+.brief-group,
+#simulador {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 16px;
+}
+.brief-group + .brief-group {
+  margin-top: 40px;
+}
+.brief-form .field {
+  grid-column: 1 / -1;
+  display: grid;
+  align-content: end;
+  gap: 8px;
+}
+.brief-form .field.half {
+  grid-column: auto;
+}
+.brief-form .field > label,
+.brief-form .field > legend {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.brief-form .field > legend {
+  margin-bottom: 8px;
+}
+.brief-form .field > input {
+  width: 100%;
+  min-height: 52px;
+  padding: 8px 16px;
+  border: 1px solid var(--field-line);
+  border-radius: 16px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: 16px; /* smaller text makes iOS zoom in on focus */
+}
+.brief-form input::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+.brief-form .field > input:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+.brief-form input[type='file']::file-selector-button {
+  margin-right: 16px;
+  padding: 8px 16px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--chip);
+  color: var(--chip-ink);
+  font: inherit;
+  font-size: 15px;
+  font-weight: 600;
+}
+/* Keeps a focused field clear of the header and of the fixed actions. */
+.brief-form input {
+  scroll-margin: 104px 0 168px;
+}
+.brief-form .options label {
+  min-height: 44px;
+  padding: 8px 16px;
+  gap: 8px;
+  border-color: var(--field-line);
+  background: var(--surface);
+  font-size: 15px;
+}
+.brief-form .options label:has(input:checked) {
+  border-color: var(--accent);
+  background: var(--chip);
+}
+.brief-form .options label:has(input:focus-visible) {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.brief-form .options input:focus-visible {
+  outline: 0;
+}
+.brief-check {
+  position: relative;
+  display: block;
+  min-height: 44px;
+  padding: 8px 0 8px 32px;
+  line-height: 1.6;
+}
+.brief-check input {
+  position: absolute;
+  left: 0;
+  top: 11px;
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  accent-color: var(--accent);
+}
+.brief-form .note {
+  margin: 24px 0 0;
+  font-size: 15px;
+}
+#arquivos-area {
+  margin-top: 24px;
+}
+#arquivos-area .note {
+  margin: 0;
+}
+
+.sim-resultado,
+#simulador > p {
+  grid-column: 1 / -1;
+  margin: 0;
+}
+#simulador > p {
+  color: var(--muted);
+  font-size: 15px;
+}
+.sim-resultado {
+  margin-top: 24px;
+}
+.sim-resultado p {
+  margin: 0 0 16px;
+}
+.sim-resultado strong {
+  display: block;
+  font:
+    700 32px/1.2 'Fraunces',
+    Georgia,
+    serif;
+}
+.brief-form dl {
+  margin: 0;
+}
+.sim-resultado dl > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 8px 0;
+}
+.brief-form dt {
+  color: var(--muted);
+  font-size: 15px;
+}
+.brief-form dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.sim-resultado dd {
+  text-align: right;
+}
+#review > div {
+  margin-bottom: 40px;
+}
+#review dl {
+  margin: 16px 0 0;
+}
+#review p {
+  margin: 16px 0 0;
+  color: var(--muted);
+  font-size: 15px;
+}
+#review dd + dt {
+  margin-top: 16px;
+}
+
+.brief-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 40px;
+}
+.brief-page .btn {
+  min-height: 48px;
+  padding: 8px 24px;
+  border-radius: 999px;
+  justify-content: center;
+  font-size: 16px;
+}
+.brief-page .btn:not(.primary) {
+  border-color: var(--field-line);
+}
+.brief-form .form-error {
+  flex-basis: 100%;
+  margin: 0;
+  color: light-dark(#b81922, #ff8389);
+  font-size: 15px;
+}
+.brief-draft {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 24px;
+  margin-top: 24px;
+  color: var(--muted);
+  font-size: 15px;
+}
+.brief-draft p {
+  flex-basis: 100%;
+  margin: 0;
+}
+.brief-draft .note:empty {
+  display: none;
+}
+.brief-erase {
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--accent);
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.brief .quote-done {
+  border-radius: 16px;
+}
+.brief .quote-done h2::after {
+  display: none;
+}
+@media (max-width: 760px) {
+  .freela.brief-page {
+    padding-bottom: 0;
+  }
+  .brief-actions .primary {
+    flex: 1;
+  }
+}
+/* A message under one field must not push down the field beside it. */
+.brief-group:has(.form-error:not([hidden])) .field {
+  align-content: start;
+}
+/* On short screens (landscape) the actions stay in the page, so they never cover a field. */
+@media (max-width: 760px) and (min-height: 500px) {
+  .brief-actions {
+    position: sticky;
+    z-index: 5;
+    bottom: 0;
+    margin: 24px -16px 0;
+    padding: 8px 16px max(8px, env(safe-area-inset-bottom));
+    background: var(--bg);
+    border-top: 1px solid var(--line);
+  }
+}
+/* The keyboard of a phone may cover the page without resizing it, so the actions let go while someone types. */
+@media (pointer: coarse) {
+  .brief-form:has(.field > input:not([type='file']):focus) .brief-actions {
+    position: static;
+  }
+}
+@media (max-width: 560px) {
+  .brief-group {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .brief-form .field.half {
+    grid-column: 1 / -1;
+  }
+}
+/* Label and pills share a line when there is room. A floated legend becomes a regular grid item. */
+@media (min-width: 640px) {
+  .brief-form .choice-row {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+  }
+  .brief-form .choice-row > legend {
+    float: left;
+    margin: 0;
+  }
+}
+@media (min-width: 960px) {
+  .brief {
+    display: grid;
+    grid-template-columns: 240px minmax(0, 720px);
+    column-gap: 80px;
+    align-items: start;
+    padding-top: 64px;
+    padding-bottom: 80px;
+  }
+  .brief-head {
+    position: sticky;
+    top: 104px;
+    margin: 0;
+  }
+  .brief-meter {
+    grid-template-columns: 1fr;
+    margin-top: 40px;
+  }
+  .brief-cup {
+    width: 118px;
+    height: 104px;
+    margin-bottom: 8px;
+    stroke-width: 3;
+  }
 }

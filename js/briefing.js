@@ -14,6 +14,10 @@ const fileArea = document.getElementById('arquivos-area');
 const fileInput = document.getElementById('b-anexos');
 const semRascunho = document.getElementById('sem-rascunho');
 const rascunhoInfo = document.getElementById('rascunho-info');
+const meter = document.getElementById('b-meter');
+const review = document.getElementById('review');
+const consentError = document.getElementById('b-consent-error');
+const actions = document.querySelector('.brief-actions');
 fileInput.disabled = true;
 fetch(`${API_URL}/api/config`)
   .then((r) => (r.ok ? r.json() : {}))
@@ -25,103 +29,191 @@ fetch(`${API_URL}/api/config`)
     }
   })
   .catch(() => {});
+let rascunho = lerRascunho();
+let definirSimulador = () => {
+  form.elements.simulacao.value = '';
+};
 iniciarSimulador(document.getElementById('simulador'), (data) => {
   form.elements.simulacao.value = JSON.stringify(data);
-}).catch(() => {
-  document.getElementById('simulador').textContent = 'Estimativa indisponível; converse com Luan sobre os valores.';
-});
+})
+  .then((definir) => {
+    definirSimulador = definir;
+    definir(escolhasDoRascunho(rascunho));
+  })
+  .catch(() => {
+    document.getElementById('simulador').textContent = 'Estimativa indisponível; converse com Luan sobre os valores.';
+  });
 let step = 0;
 initTheme();
 form.elements.iniciado_em.value = Date.now();
 const envioId = criarEnvio(form);
-for (const [key, value] of Object.entries(lerRascunho())) {
+for (const [key, value] of Object.entries(rascunho)) {
   if (form.elements[key] && !['consentimento', 'site', 'iniciado_em'].includes(key)) form.elements[key].value = value;
 }
 semRascunho.checked = rascunhoDesligado();
+/** The extras have no field name of their own: the draft keeps them inside `simulacao`. */
+function escolhasDoRascunho(respostas) {
+  let simulacao = null;
+  try {
+    simulacao = JSON.parse(respostas.simulacao);
+  } catch {
+    // Drafts without a valid estimate still keep plan and billing in their own fields.
+  }
+  return {
+    plano: respostas['sim-plano'] ?? simulacao?.plano,
+    periodo: respostas['sim-periodo'] ?? simulacao?.periodo,
+    extras: simulacao?.extras,
+  };
+}
+function mostrarErro(texto, lugar = actions) {
+  lugar[lugar === actions ? 'prepend' : 'append'](error);
+  error.textContent = texto;
+  error.hidden = false;
+}
+function limparErros() {
+  error.hidden = true;
+  consentError.hidden = true;
+  form.elements.consentimento.removeAttribute('aria-invalid');
+}
+/** Explains the first missing answer next to it, where the keyboard of a phone does not hide the message. */
+function apontar(invalid) {
+  if (invalid === form.elements.consentimento) {
+    consentError.hidden = false;
+    invalid.setAttribute('aria-invalid', 'true');
+  } else mostrarErro('Preencha os campos marcados com *.', invalid.closest('.field'));
+  invalid.focus();
+}
+function mostrarAviso() {
+  document.getElementById('b-intro-rascunho').hidden = semRascunho.checked;
+  document.getElementById('rascunho-aviso').textContent = semRascunho.checked
+    ? 'Suas respostas não ficam salvas: se você sair desta página, elas se perdem.'
+    : 'Suas respostas ficam salvas só neste aparelho até você enviar.';
+}
 function answers() {
   return Object.fromEntries(
     [...form.elements]
       .filter((el) => el.name && !['site', 'iniciado_em', 'consentimento'].includes(el.name))
+      .filter((el) => el.type !== 'radio' || el.checked)
       .map((el) => [el.name, el.value.trim()]),
   );
+}
+/** Lists the answers under the name of their step, with the undecided ones together at its end. */
+function showReview() {
+  review.replaceChildren();
+  for (const el of steps.slice(0, -1)) {
+    const list = document.createElement('dl');
+    const undecided = [];
+    for (const input of el.querySelectorAll('[name]:not([type=hidden])')) {
+      if (input.type === 'radio' ? !input.checked : !input.value) continue;
+      const label = input.type === 'radio' ? input.closest('fieldset').querySelector('legend') : input.labels[0];
+      if (!input.value) {
+        undecided.push(label.textContent.replace(/\?$/, ''));
+        continue;
+      }
+      const term = document.createElement('dt');
+      const answer = document.createElement('dd');
+      term.textContent = label.textContent.replace(/\s*\*\s*$/, '');
+      answer.textContent = input.type === 'radio' ? input.labels[0].textContent.trim() : input.value;
+      list.append(term, answer);
+    }
+    if (!list.children.length && !undecided.length) continue;
+    const group = document.createElement('div');
+    const title = document.createElement('h3');
+    title.textContent = el.querySelector('h2').textContent;
+    group.append(title);
+    if (list.children.length) group.append(list);
+    if (undecided.length) {
+      const note = document.createElement('p');
+      note.textContent = `Ainda não sei: ${undecided.join(', ')}`;
+      group.append(note);
+    }
+    review.append(group);
+  }
 }
 function show() {
   steps.forEach((el, i) => {
     el.hidden = i !== step;
   });
+  document.getElementById('b-intro').hidden = step > 0;
+  mostrarAviso();
   document.getElementById('step-progress').textContent = `Etapa ${step + 1} de ${steps.length}`;
   document.getElementById('step-bar').max = steps.length;
   document.getElementById('step-bar').value = step + 1;
+  meter.style.setProperty('--done', (step + 1) / steps.length);
   fileArea.hidden = step !== steps.length - 1;
   previous.hidden = step === 0;
   next.hidden = step === steps.length - 1;
   send.hidden = !next.hidden;
-  if (!send.hidden) {
-    const review = document.getElementById('review');
-    review.replaceChildren();
-    for (const el of form.querySelectorAll('[name]:not([type=hidden]):not([type=checkbox])')) {
-      if (!el.value) continue;
-      const p = document.createElement('p');
-      const label = document.createElement('strong');
-      label.textContent = `${form.querySelector(`label[for="${el.id}"]`)?.textContent || el.name}: `;
-      p.append(label, document.createTextNode(el.value));
-      review.append(p);
-    }
-  }
+  if (!send.hidden) showReview();
 }
-form.addEventListener('input', (event) => {
+/** Opens a step from its beginning, with the focus on its title. */
+function goTo(index) {
+  step = index;
+  show();
+  scrollTo({ top: 0, behavior: 'instant' });
+  steps[step].querySelector('h2').focus({ preventScroll: true });
+}
+function salvar(event) {
   if (event.target === semRascunho) return;
   rascunhoInfo.textContent = '';
   salvarRascunho(answers());
-});
+}
+form.addEventListener('input', salvar);
+// The estimate is recalculated on change, after input.
+form.addEventListener('change', salvar);
+form.elements.consentimento.addEventListener('change', limparErros);
 semRascunho.addEventListener('change', () => {
   desligarRascunho(semRascunho.checked);
+  mostrarAviso();
   salvarRascunho(answers());
-  rascunhoInfo.textContent = semRascunho.checked
-    ? 'Rascunho apagado. Se você sair desta página, as respostas se perdem.'
-    : 'Rascunho ligado neste aparelho.';
+  rascunhoInfo.textContent = semRascunho.checked ? 'Rascunho apagado.' : 'Rascunho ligado neste aparelho.';
 });
 document.getElementById('apagar-rascunho').addEventListener('click', () => {
   if (!confirm('Apagar o rascunho e limpar todas as respostas?')) return;
   apagarRascunho();
+  rascunho = {};
   // The fields go too: otherwise the next keystroke would save everything again.
   for (const el of form.querySelectorAll('.brief-step [name]:not([type=hidden], [type=checkbox])')) {
-    if (!el.closest('#simulador')) el.value = '';
+    if (el.closest('#simulador')) continue;
+    if (el.type === 'radio') el.checked = el.value === '';
+    else el.value = '';
   }
+  definirSimulador();
   form.elements.consentimento.checked = false;
   fileInput.value = '';
-  error.hidden = true;
-  step = 0;
-  show();
+  limparErros();
+  goTo(0);
   rascunhoInfo.textContent = 'Rascunho apagado.';
 });
 next.addEventListener('click', () => {
-  const invalid = steps[step].querySelector(':invalid');
-  error.hidden = !invalid;
+  const invalid = steps[step].querySelector('input:invalid');
+  limparErros();
   if (invalid) {
-    invalid.focus();
+    apontar(invalid);
     return;
   }
-  step++;
-  show();
-  steps[step].querySelector('legend').scrollIntoView({ block: 'center' });
+  goTo(step + 1);
 });
 previous.addEventListener('click', () => {
-  step--;
-  error.hidden = true;
-  show();
+  limparErros();
+  goTo(step - 1);
 });
 form.addEventListener('submit', async (event) => {
   event.preventDefault();
+  // Enter in a field submits the form; before the last step it only moves on.
+  if (step < steps.length - 1) {
+    next.click();
+    return;
+  }
+  limparErros();
   if (!form.checkValidity()) {
-    error.hidden = false;
-    const invalid = form.querySelector(':invalid');
+    const invalid = form.querySelector('input:invalid');
     const index = steps.findIndex((el) => el.contains(invalid));
     if (index >= 0) {
       step = index;
       show();
     }
-    invalid?.focus();
+    apontar(invalid);
     return;
   }
   const files = [...fileInput.files];
@@ -129,8 +221,7 @@ form.addEventListener('submit', async (event) => {
     files.reduce((n, f) => n + f.size, 0) > 10 * 1024 * 1024 ||
     files.some((f) => !['application/pdf', 'image/jpeg', 'image/png', 'image/webp'].includes(f.type))
   ) {
-    error.textContent = 'Escolha arquivos PDF, JPG, PNG ou WEBP de até 10 MB no total.';
-    error.hidden = false;
+    mostrarErro('Escolha arquivos PDF, JPG, PNG ou WEBP de até 10 MB no total.');
     return;
   }
   send.disabled = true;
@@ -159,21 +250,21 @@ form.addEventListener('submit', async (event) => {
       }),
     });
     if (files.length && res.status === 503) {
-      error.textContent =
-        'O envio de arquivos está indisponível. Remova os arquivos, envie o briefing e mande-os pelo WhatsApp.';
-      error.hidden = false;
+      mostrarErro(
+        'O envio de arquivos está indisponível. Remova os arquivos, envie o briefing e mande-os pelo WhatsApp.',
+      );
       return;
     }
     if (!res.ok) throw new Error('submission failed');
     document.getElementById('b-sem-arquivos').hidden = (await res.json()).anexos_enviados !== false;
     apagarRascunho();
     form.hidden = true;
+    meter.hidden = true;
     done.hidden = false;
     done.querySelector('a').href = 'https://wa.me/5595991522429';
     done.focus();
   } catch {
-    error.textContent = 'Não foi possível enviar. Suas respostas continuam nesta página; tente novamente.';
-    error.hidden = false;
+    mostrarErro('Não foi possível enviar. Suas respostas continuam nesta página; tente novamente.');
   } finally {
     send.disabled = false;
   }
@@ -182,3 +273,4 @@ show();
 // Only now can the form send anything; until here the page shows the direct contacts instead.
 document.getElementById('b-fallback').remove();
 form.hidden = false;
+meter.hidden = false;
